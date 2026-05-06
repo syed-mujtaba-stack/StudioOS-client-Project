@@ -1,0 +1,5694 @@
+{
+  "exportedAt": "2026-05-06T00:05:55.223Z",
+  "version": "5",
+  "appVersion": "v0.10.0",
+  "appName": "Studio/OS",
+  "data": {
+    "projects": [
+      {
+        "id": "STD-2025-014",
+        "name": "Marwah Residence",
+        "category": "Home Owner",
+        "propertyType": "Villa",
+        "siteCondition": "Brownfield – Renovation (Layout Changes Possible)",
+        "serviceType": "Design + Build (Turnkey)",
+        "city": "Mumbai",
+        "state": "MH",
+        "startDate": "14 Jan 2026",
+        "expCompletion": "28 Aug 2026",
+        "currentStage": "Design Development",
+        "status": "on-track",
+        "progress": 42,
+        "pendingApprovals": 2,
+        "overdueTasks": 1,
+        "paymentDue": true,
+        "pm": "Riya Sharma",
+        "pmInitials": "RS",
+        "client": "Aakash & Naina Marwah",
+        "accent": "#B4593C",
+        "_wizard": {
+          "primaryClientId": 1,
+          "onboardingAttentionTags": [
+            "Multiple stakeholders",
+            "High urgency"
+          ],
+          "clientFlags": [
+            "Family approval required",
+            "Slow decision maker"
+          ],
+          "builtUpArea": "6200",
+          "numberOfLevels": "4",
+          "includedScope": "Full interior design, custom joinery, lighting, soft furnishings, art curation.",
+          "excludedScope": "Civil structural changes, exterior landscaping.",
+          "decisionMakers": [
+            {
+              "name": "Aakash Marwah",
+              "role": "Owner",
+              "contact": "+91 98201 12345",
+              "email": "aakash@marwah.in",
+              "commPref": [
+                "WhatsApp",
+                "Email"
+              ]
+            },
+            {
+              "name": "Naina Marwah",
+              "role": "Spouse",
+              "contact": "+91 98201 67890",
+              "email": "naina@marwah.in",
+              "commPref": [
+                "WhatsApp"
+              ]
+            },
+            {
+              "name": "Mr. Marwah Sr.",
+              "role": "Father (final approval)",
+              "contact": "",
+              "email": "",
+              "commPref": [
+                "Call"
+              ]
+            }
+          ],
+          "externalStakeholders": [
+            {
+              "vendorId": 1,
+              "projectRole": "Civil + finishing — primary contractor",
+              "projectNotes": "Awarded after 3-vendor RFQ. Atlas PM is Mahesh Krishnan."
+            },
+            {
+              "vendorId": 2,
+              "projectRole": "Lighting design + selection",
+              "projectNotes": ""
+            }
+          ],
+          "paymentTerms": [
+            {
+              "name": "Signing advance",
+              "linkedStage": "Onboarding",
+              "percentage": "15",
+              "amount": "900000",
+              "triggerCondition": "On signed contract",
+              "reminderEnabled": false,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Concept signoff",
+              "linkedStage": "Concept",
+              "percentage": "20",
+              "amount": "1200000",
+              "triggerCondition": "On client approval",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "DD signoff",
+              "linkedStage": "Design Development",
+              "percentage": "25",
+              "amount": "1500000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Procurement release",
+              "linkedStage": "Procurement",
+              "percentage": "30",
+              "amount": "1800000",
+              "triggerCondition": "On stage start",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Handover",
+              "linkedStage": "Handover",
+              "percentage": "10",
+              "amount": "600000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            }
+          ],
+          "siteUpdates": [
+            {
+              "id": "su-mr-1",
+              "title": "Ground floor demo started — load-bearing wall identified",
+              "category": "Progress",
+              "date": "2026-02-12",
+              "author": "Devansh Iyer (Site Manager)",
+              "spaceRef": "Ground Floor → Living Room",
+              "photos": [
+                {
+                  "id": "ph-mr-1",
+                  "caption": "Wall before demo"
+                },
+                {
+                  "id": "ph-mr-2",
+                  "caption": "Layout marking on floor"
+                }
+              ],
+              "clientNotes": "Demo work started on schedule. The internal wall between living and dining is being assessed for removal — structural consultant visit booked for Friday.",
+              "internalNotes": "Wall is load-bearing, contractor flagged column thickening required before removal. ₹40-50K extra in steel reinforcement, will surface in next variation order. Atlas Build PM aware.",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "su-mr-2",
+              "title": "Italian marble slab inspection — Statuario",
+              "category": "Milestone",
+              "date": "2026-02-22",
+              "author": "Meher Kapoor (Designer)",
+              "spaceRef": "Living Room → Flooring",
+              "photos": [
+                {
+                  "id": "ph-mr-3",
+                  "caption": "Slab 1 — vein matching front face"
+                },
+                {
+                  "id": "ph-mr-4",
+                  "caption": "Slab 2 — book-match candidate"
+                },
+                {
+                  "id": "ph-mr-5",
+                  "caption": "Vendor warehouse view"
+                }
+              ],
+              "clientNotes": "Inspected 4 slabs at the vendor warehouse. Selected 2 with the cleanest veining for the living room floor — book-matching planned at the central lounge zone. Photos attached for your records.",
+              "internalNotes": "Vendor pricing held at ₹950/sqft despite supply tightness. Backup quarry contact saved if these don't hold cure. Slab thickness verified at 18mm — within spec.",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "su-mr-3",
+              "title": "Master bedroom wardrobe — joinery delay flag",
+              "category": "Issue",
+              "date": "2026-03-05",
+              "author": "Devansh Iyer (Site Manager)",
+              "spaceRef": "First Floor → Master Bedroom → Wardrobe",
+              "photos": [
+                {
+                  "id": "ph-mr-6",
+                  "caption": "Vendor workshop — partial frame"
+                }
+              ],
+              "clientNotes": "Master bedroom wardrobe joinery is delayed by approximately one week. Vendor is sourcing replacement Hettich hinges that meet the original soft-close spec. New delivery date: 18 March. We will recover the lost time in the parallel-track painting work.",
+              "internalNotes": "Vendor screwed up the original Hettich PO — wrong hinge series shipped from Pune. They're absorbing the cost of replacement (₹14K worth of hardware) plus expediting fee. If this happens again with their 2nd commitment we should escalate to their MD.",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "comms": [
+            {
+              "id": "cm-mr-1",
+              "author": "Riya Sharma (Project Manager)",
+              "body": "Kicking off internal coord — Atlas needs the structural consultant report by EOW or wall demo gets delayed. I'll chase Anil tomorrow.",
+              "timestamp": "2026-02-10T14:32:00.000Z",
+              "internalAnnotation": "",
+              "isClientVisible": false,
+              "isVendorVisible": false,
+              "isInternalOnly": true
+            },
+            {
+              "id": "cm-mr-2",
+              "author": "Riya Sharma (Project Manager)",
+              "body": "Hi Aakash — checking in ahead of Friday's site visit. Confirming 11am, our structural consultant Anil joining. Brief agenda: walk the ground floor demo zone, review the proposed wall removal, sign off on column thickening if everyone's aligned. We'll have the marble samples on site as well for your selection.",
+              "timestamp": "2026-02-13T09:15:00.000Z",
+              "internalAnnotation": "Worth flagging to client team that wall removal is now contingent on consultant signoff — manage expectations.",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            },
+            {
+              "id": "cm-mr-3",
+              "author": "Atlas Build (Vendor)",
+              "body": "Confirmed Friday 11am attendance. We'll have demolition crew on standby — if signoff happens that day we can start by Monday. Steel reinforcement quote attached separately, will share by Wednesday EOD.",
+              "timestamp": "2026-02-13T15:42:00.000Z",
+              "internalAnnotation": "",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "cm-mr-4",
+              "author": "Meher Kapoor (Designer)",
+              "body": "Need a heads up — vendor is dragging on the wardrobe Hettich hinge replacement. I'm holding the door delivery until they confirm new ETA. Riya, fyi for client comms.",
+              "timestamp": "2026-03-04T11:20:00.000Z",
+              "internalAnnotation": "",
+              "isClientVisible": false,
+              "isVendorVisible": false,
+              "isInternalOnly": true
+            },
+            {
+              "id": "cm-mr-5",
+              "author": "Riya Sharma (Project Manager)",
+              "body": "Aakash — small update on the master bedroom wardrobe. Vendor had a hardware issue and we're holding delivery by ~1 week to make sure the soft-close mechanism is exactly to spec. Posting a site update with details. No project-level timeline impact, we're absorbing it via parallel work.",
+              "timestamp": "2026-03-05T16:00:00.000Z",
+              "internalAnnotation": "Dont mention vendor name in client comms unless asked.",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "moms": [
+            {
+              "id": "mom-mr-1",
+              "title": "Concept review + material direction signoff",
+              "type": "Client Review",
+              "date": "2026-01-22",
+              "time": "11:00",
+              "location": "Studio (Bandra office)",
+              "attendees": [
+                {
+                  "id": "att-mr-1-1",
+                  "name": "Aanya Sharma (Founder)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-1-2",
+                  "name": "Riya Sharma (Project Manager)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-1-3",
+                  "name": "Meher Kapoor (Designer)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-1-4",
+                  "name": "Aakash Marwah (Client)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-1-5",
+                  "name": "Priya Marwah (Client)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-1-6",
+                  "name": "Vikram Marwah (Client father)",
+                  "present": false
+                }
+              ],
+              "agendaItems": [
+                {
+                  "id": "ag-mr-1-1",
+                  "text": "Walk-through of concept boards (Heritage / Coastal / Modern)"
+                },
+                {
+                  "id": "ag-mr-1-2",
+                  "text": "Material library — stones, woods, finishes"
+                },
+                {
+                  "id": "ag-mr-1-3",
+                  "text": "Layout discussion — living room expansion option"
+                },
+                {
+                  "id": "ag-mr-1-4",
+                  "text": "Budget envelope confirmation"
+                },
+                {
+                  "id": "ag-mr-1-5",
+                  "text": "Next stage: DD timeline"
+                }
+              ],
+              "decisions": [
+                {
+                  "id": "dc-mr-1-1",
+                  "text": "Heritage concept selected as primary direction. Coastal elements to be incorporated in master bedroom only.",
+                  "linkedApprovalId": null
+                },
+                {
+                  "id": "dc-mr-1-2",
+                  "text": "Italian marble (Statuario) approved for living room flooring. Vendor sourcing to begin.",
+                  "linkedApprovalId": null
+                },
+                {
+                  "id": "dc-mr-1-3",
+                  "text": "Living room wall removal — exploration approved, contingent on structural consultant signoff.",
+                  "linkedApprovalId": null
+                }
+              ],
+              "actionItems": [
+                {
+                  "id": "ai-mr-1-1",
+                  "text": "Engage structural consultant for load-bearing wall assessment",
+                  "assignee": "Team: Riya Sharma (PM)",
+                  "dueDate": "2026-02-05",
+                  "linkedTaskId": null
+                },
+                {
+                  "id": "ai-mr-1-2",
+                  "text": "Source 4-6 marble slab samples from vendor for in-person review",
+                  "assignee": "Team: Meher Kapoor (Designer)",
+                  "dueDate": "2026-02-12",
+                  "linkedTaskId": null
+                },
+                {
+                  "id": "ai-mr-1-3",
+                  "text": "Share revised DD program with milestones",
+                  "assignee": "Team: Riya Sharma (PM)",
+                  "dueDate": "2026-01-29",
+                  "linkedTaskId": null
+                }
+              ],
+              "clientNotes": "Excellent session — alignment on direction and material palette. Heritage with Sabyasachi/Nilaya wallpaper as the foyer accent. Marble selection to follow vendor visit. Wall-removal feasibility next on the critical path.",
+              "internalNotes": "Vikram (father) absent — Aakash mentioned he'll need a separate walkthrough. Priya pushed back gently on the marble selection rate (₹950/sqft); managed it by emphasizing the book-matching technique value. Meher to prep alternate options at ₹650-750 range as backup.",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            },
+            {
+              "id": "mom-mr-2",
+              "title": "Site visit + structural consultant walkthrough",
+              "type": "Site Visit",
+              "date": "2026-02-13",
+              "time": "11:00",
+              "location": "14B Marwah Apartments, Bandra West",
+              "attendees": [
+                {
+                  "id": "att-mr-2-1",
+                  "name": "Riya Sharma (Project Manager)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-2-2",
+                  "name": "Devansh Iyer (Site Manager)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-2-3",
+                  "name": "Anil Kulkarni (Structural Consultant)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-2-4",
+                  "name": "Aakash Marwah (Client)",
+                  "present": true
+                },
+                {
+                  "id": "att-mr-2-5",
+                  "name": "Atlas Build PM (Vendor)",
+                  "present": true
+                }
+              ],
+              "agendaItems": [
+                {
+                  "id": "ag-mr-2-1",
+                  "text": "Walk demo zone (Living + Dining)"
+                },
+                {
+                  "id": "ag-mr-2-2",
+                  "text": "Structural assessment — load-bearing wall"
+                },
+                {
+                  "id": "ag-mr-2-3",
+                  "text": "Marble slab review (3 options on site)"
+                },
+                {
+                  "id": "ag-mr-2-4",
+                  "text": "Demolition signoff + commencement timeline"
+                }
+              ],
+              "decisions": [
+                {
+                  "id": "dc-mr-2-1",
+                  "text": "Wall removal approved with column thickening. Steel reinforcement spec to be issued by Atlas next week.",
+                  "linkedApprovalId": null
+                },
+                {
+                  "id": "dc-mr-2-2",
+                  "text": "Statuario slabs — Slab 1 and Slab 2 selected for living room book-match.",
+                  "linkedApprovalId": null
+                },
+                {
+                  "id": "dc-mr-2-3",
+                  "text": "Demolition cleared to start Monday Feb 17.",
+                  "linkedApprovalId": null
+                }
+              ],
+              "actionItems": [
+                {
+                  "id": "ai-mr-2-1",
+                  "text": "Issue steel reinforcement quote with timeline and cost",
+                  "assignee": "External: Atlas Build (Vendor)",
+                  "dueDate": "2026-02-19",
+                  "linkedTaskId": null
+                },
+                {
+                  "id": "ai-mr-2-2",
+                  "text": "Reserve Slab 1 + Slab 2 with vendor; advance ₹50K",
+                  "assignee": "Team: Riya Sharma (PM)",
+                  "dueDate": "2026-02-15",
+                  "linkedTaskId": null
+                },
+                {
+                  "id": "ai-mr-2-3",
+                  "text": "Prepare variation order documentation for column thickening cost",
+                  "assignee": "Team: Riya Sharma (PM)",
+                  "dueDate": "2026-02-22",
+                  "linkedTaskId": null
+                }
+              ],
+              "clientNotes": "Productive site visit. Wall removal cleared with structural mitigation. Marble slabs locked. Demolition starts Monday — site manager Devansh will share progress updates throughout. Variation order for steel reinforcement coming separately.",
+              "internalNotes": "Atlas tried to inflate the steel quote on the spot — verbal ₹85K, written quote needed. If they come back high, Anil has a recommended fabricator we can use as comp. Aakash didnt push back on the variation cost — keep that line open without overplaying.",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "projectTasks": [
+            {
+              "id": "tk-mr-1",
+              "title": "Issue formal variation order for steel reinforcement",
+              "description": "Document the structural mitigation cost from Atlas — written quote, scope, signoff route.",
+              "linkedStage": "Working Drawings",
+              "linkedActivity": "Variation orders",
+              "assigneeId": 2,
+              "assigneeName": "Riya Sharma",
+              "assignedById": 1,
+              "assignedAt": "2026-05-02",
+              "assignee": "Riya Sharma",
+              "status": "in_progress",
+              "dueDate": "2026-05-08",
+              "createdOn": "2026-05-02",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": false,
+              "isInternalOnly": true
+            },
+            {
+              "id": "tk-mr-2",
+              "title": "Finalise master bedroom wardrobe joinery drawings",
+              "description": "Update wardrobe sections after Hettich hinge change — re-issue to Atlas joinery team.",
+              "linkedStage": "Working Drawings",
+              "linkedActivity": "Joinery details",
+              "assigneeId": 3,
+              "assigneeName": "Meher Kapoor",
+              "assignedById": 1,
+              "assignedAt": "2026-05-03",
+              "assignee": "Meher Kapoor",
+              "status": "todo",
+              "dueDate": "2026-05-12",
+              "createdOn": "2026-05-03",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-mr-3",
+              "title": "Site visit — verify marble book-matching at Atlas warehouse",
+              "description": "Confirm the two Statuario slabs are book-matched correctly for living room layout.",
+              "linkedStage": "Procurement",
+              "linkedActivity": "Vendor coordination",
+              "assigneeId": 4,
+              "assigneeName": "Devansh Iyer",
+              "assignedById": 2,
+              "assignedAt": "2026-04-22",
+              "assignee": "Devansh Iyer",
+              "status": "todo",
+              "dueDate": "2026-04-28",
+              "createdOn": "2026-04-22",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-mr-4",
+              "title": "Send concept presentation to Mr. Marwah Sr.",
+              "description": "Final family approval — schedule call with Aakash + Naina + Mr. Marwah Sr.",
+              "linkedStage": "Concept",
+              "linkedActivity": "Client presentation",
+              "assigneeId": 2,
+              "assigneeName": "Riya Sharma",
+              "assignedById": 1,
+              "assignedAt": "2026-04-08",
+              "assignee": "Riya Sharma",
+              "status": "done",
+              "dueDate": "2026-04-15",
+              "createdOn": "2026-04-08",
+              "completedOn": "2026-04-14",
+              "masterRef": null,
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "projectApprovals": [
+            {
+              "id": "ap-mr-1",
+              "title": "Living room wall removal — structural mitigation cost ₹85K",
+              "typeName": "Variation Order",
+              "linkedStage": "Working Drawings",
+              "linkedActivity": "Variation orders",
+              "requestedFrom": "Aakash Marwah",
+              "raisedBy": "Riya Sharma",
+              "status": "pending",
+              "clientFacing": "yes",
+              "dueDate": "2026-05-09",
+              "raisedOn": "2026-05-01",
+              "decisionDate": "",
+              "decisionNotes": "",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            },
+            {
+              "id": "ap-mr-2",
+              "title": "Master bedroom wardrobe — Hettich Series-90 vs Series-100",
+              "typeName": "Spec Approval",
+              "linkedStage": "Working Drawings",
+              "linkedActivity": "Joinery details",
+              "requestedFrom": "Aakash Marwah",
+              "raisedBy": "Meher Kapoor",
+              "status": "pending",
+              "clientFacing": "yes",
+              "dueDate": "2026-05-15",
+              "raisedOn": "2026-05-03",
+              "decisionDate": "",
+              "decisionNotes": "",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "ap-mr-3",
+              "title": "Concept design freeze — final layout",
+              "typeName": "Stage Signoff",
+              "linkedStage": "Concept",
+              "linkedActivity": "Client presentation",
+              "requestedFrom": "Mr. Marwah Sr.",
+              "raisedBy": "Riya Sharma",
+              "status": "approved",
+              "clientFacing": "yes",
+              "dueDate": "2026-04-15",
+              "raisedOn": "2026-04-08",
+              "decisionDate": "2026-04-14",
+              "decisionNotes": "Approved with one change — guest bath fixtures upgraded to TOTO from original Kohler spec.",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "projectLevels": [
+            {
+              "id": "lv-mr-1",
+              "name": "Ground Floor",
+              "masterRef": 1,
+              "levelType": "Ground",
+              "levelOrder": 0,
+              "expanded": true,
+              "zones": [
+                {
+                  "id": "zn-mr-1",
+                  "name": "Public Areas",
+                  "masterRef": 1,
+                  "expanded": true,
+                  "spaces": [
+                    {
+                      "id": "sp-mr-1",
+                      "name": "Foyer",
+                      "masterRef": 1,
+                      "expanded": false,
+                      "features": [
+                        {
+                          "id": "ft-mr-1",
+                          "name": "Wall Treatment",
+                          "masterRef": 1,
+                          "expanded": false,
+                          "elements": [
+                            {
+                              "id": "el-mr-1",
+                              "name": "Wallpaper",
+                              "masterRef": 3,
+                              "expanded": false,
+                              "specs": [
+                                {
+                                  "id": "sc-mr-1",
+                                  "name": "Sabyasachi for Nilaya — Heritage",
+                                  "masterRef": null,
+                                  "unit": "sqft",
+                                  "baseRate": "420"
+                                }
+                              ],
+                              "checklists": [],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sp-mr-2",
+                      "name": "Living Room",
+                      "masterRef": 2,
+                      "expanded": true,
+                      "features": [
+                        {
+                          "id": "ft-mr-2",
+                          "name": "Wall Treatment",
+                          "masterRef": 1,
+                          "expanded": true,
+                          "elements": [
+                            {
+                              "id": "el-mr-2",
+                              "name": "Wall Paint",
+                              "masterRef": 1,
+                              "expanded": true,
+                              "specs": [
+                                {
+                                  "id": "sc-mr-2",
+                                  "name": "Asian Royale Aspira — Matte White",
+                                  "masterRef": 1,
+                                  "unit": "—",
+                                  "baseRate": ""
+                                },
+                                {
+                                  "id": "sc-mr-3",
+                                  "name": "Berger Silk Glamor — Off White (accent wall)",
+                                  "masterRef": 2,
+                                  "unit": "—",
+                                  "baseRate": ""
+                                },
+                                {
+                                  "id": "sc-mr-4",
+                                  "name": "Texture finish — Lime Wash (feature wall)",
+                                  "masterRef": 3,
+                                  "unit": "—",
+                                  "baseRate": ""
+                                }
+                              ],
+                              "checklists": [
+                                {
+                                  "id": "ch-mr-1",
+                                  "name": "Wall paint QA — surface prep + coats",
+                                  "masterRef": null,
+                                  "description": "Wall sanded, primer applied, 2 coats verified, drying time observed between coats."
+                                }
+                              ],
+                              "drawings": [
+                                {
+                                  "id": "dr-mr-1",
+                                  "name": "Living Room — North Elevation",
+                                  "masterRef": 3,
+                                  "drawingType": "Elevation",
+                                  "status": "Approved",
+                                  "revision": "R2",
+                                  "description": "Material callouts, paint codes per wall."
+                                },
+                                {
+                                  "id": "dr-mr-2",
+                                  "name": "Living Room — Paint Schedule",
+                                  "masterRef": null,
+                                  "drawingType": "Schedule",
+                                  "status": "Issued",
+                                  "revision": "R1",
+                                  "description": "Wall-by-wall paint code reference table."
+                                }
+                              ],
+                              "references": [
+                                {
+                                  "id": "rf-mr-1",
+                                  "name": "Pinterest — Warm Living Room Mood",
+                                  "masterRef": 1,
+                                  "referenceType": "Inspiration",
+                                  "description": "Client-approved mood image. Warm whites with terracotta accent wall.",
+                                  "url": "https://pinterest.com/pin/example"
+                                },
+                                {
+                                  "id": "rf-mr-2",
+                                  "name": "Asian Paints — Color Card",
+                                  "masterRef": 3,
+                                  "referenceType": "Catalogue",
+                                  "description": "Royale Aspira range. Code 7723 selected.",
+                                  "url": ""
+                                }
+                              ],
+                              "boqItems": [
+                                {
+                                  "id": "bq-mr-1",
+                                  "name": "Wall Paint — 2 coat application",
+                                  "masterRef": 1,
+                                  "unit": "sqft",
+                                  "quantity": "420",
+                                  "rate": "18",
+                                  "category": "Finish"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "el-mr-3",
+                              "name": "Wall Cladding",
+                              "masterRef": 2,
+                              "expanded": false,
+                              "specs": [
+                                {
+                                  "id": "sc-mr-5",
+                                  "name": "Veneer — Walnut Polished (TV wall)",
+                                  "masterRef": 8,
+                                  "unit": "sqft",
+                                  "baseRate": "680"
+                                }
+                              ],
+                              "checklists": [],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ft-mr-3",
+                          "name": "Flooring",
+                          "masterRef": 2,
+                          "expanded": false,
+                          "elements": [
+                            {
+                              "id": "el-mr-4",
+                              "name": "Marble",
+                              "masterRef": 4,
+                              "expanded": false,
+                              "specs": [
+                                {
+                                  "id": "sc-mr-6",
+                                  "name": "Italian Marble — Statuario",
+                                  "masterRef": 4,
+                                  "unit": "sqft",
+                                  "baseRate": "850"
+                                }
+                              ],
+                              "checklists": [],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": [
+                                {
+                                  "id": "bq-mr-2",
+                                  "name": "Italian Marble flooring laid",
+                                  "masterRef": 2,
+                                  "unit": "sqft",
+                                  "quantity": "320",
+                                  "rate": "950",
+                                  "category": "Stone"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ft-mr-4",
+                          "name": "Lighting",
+                          "masterRef": 3,
+                          "expanded": false,
+                          "elements": [
+                            {
+                              "id": "el-mr-5",
+                              "name": "Chandelier",
+                              "masterRef": 6,
+                              "expanded": false,
+                              "specs": [],
+                              "checklists": [],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": []
+                            },
+                            {
+                              "id": "el-mr-6",
+                              "name": "Cove Lighting",
+                              "masterRef": 7,
+                              "expanded": false,
+                              "specs": [],
+                              "checklists": [],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": [
+                                {
+                                  "id": "bq-mr-3",
+                                  "name": "Cove lighting — installed",
+                                  "masterRef": 8,
+                                  "unit": "rft",
+                                  "quantity": "85",
+                                  "rate": "450",
+                                  "category": "Lighting"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sp-mr-3",
+                      "name": "Dining",
+                      "masterRef": 3,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                },
+                {
+                  "id": "zn-mr-2",
+                  "name": "Wet Areas",
+                  "masterRef": 2,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-mr-4",
+                      "name": "Powder Room",
+                      "masterRef": 4,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-mr-5",
+                      "name": "Kitchen",
+                      "masterRef": 5,
+                      "expanded": false,
+                      "features": [
+                        {
+                          "id": "ft-mr-5",
+                          "name": "Cabinetry",
+                          "masterRef": 16,
+                          "expanded": false,
+                          "elements": [
+                            {
+                              "id": "el-mr-7",
+                              "name": "Base Cabinets",
+                              "masterRef": 17,
+                              "expanded": false,
+                              "specs": [
+                                {
+                                  "id": "sc-mr-7",
+                                  "name": "PU Lacquer — Matte White",
+                                  "masterRef": 7,
+                                  "unit": "sqft",
+                                  "baseRate": "450"
+                                }
+                              ],
+                              "checklists": [],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lv-mr-2",
+              "name": "First Floor",
+              "masterRef": 2,
+              "levelType": "Upper",
+              "levelOrder": 1,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-mr-3",
+                  "name": "Private Areas",
+                  "masterRef": 3,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-mr-6",
+                      "name": "Master Bedroom",
+                      "masterRef": 6,
+                      "expanded": false,
+                      "features": [
+                        {
+                          "id": "ft-mr-6",
+                          "name": "Wardrobe",
+                          "masterRef": 8,
+                          "expanded": false,
+                          "elements": [
+                            {
+                              "id": "el-mr-8",
+                              "name": "Wardrobe Shutter",
+                              "masterRef": 9,
+                              "expanded": false,
+                              "specs": [
+                                {
+                                  "id": "sc-mr-8",
+                                  "name": "PU Lacquer — Matte White",
+                                  "masterRef": 7,
+                                  "unit": "sqft",
+                                  "baseRate": "450"
+                                },
+                                {
+                                  "id": "sc-mr-9",
+                                  "name": "Veneer — Walnut Polished (handle inset)",
+                                  "masterRef": 8,
+                                  "unit": "sqft",
+                                  "baseRate": "680"
+                                }
+                              ],
+                              "checklists": [
+                                {
+                                  "id": "ch-mr-2",
+                                  "name": "QA before delivery — joinery",
+                                  "masterRef": 1,
+                                  "description": "Inspection points before shutter leaves vendor: alignment, finish, hardware, soft-close."
+                                }
+                              ],
+                              "drawings": [
+                                {
+                                  "id": "dr-mr-3",
+                                  "name": "Master BR Wardrobe — Joinery Detail",
+                                  "masterRef": 5,
+                                  "drawingType": "Detail",
+                                  "status": "Approved",
+                                  "revision": "R3",
+                                  "description": "1:5 scale joinery detail with shutter section, hinge spec, edge profile."
+                                },
+                                {
+                                  "id": "dr-mr-4",
+                                  "name": "Master BR Wardrobe — Elevation",
+                                  "masterRef": 3,
+                                  "drawingType": "Elevation",
+                                  "status": "Issued",
+                                  "revision": "R2",
+                                  "description": "Full wall elevation with shutter divisions and material callouts."
+                                }
+                              ],
+                              "references": [
+                                {
+                                  "id": "rf-mr-3",
+                                  "name": "Vendor catalogue — Hettich soft-close",
+                                  "masterRef": 3,
+                                  "referenceType": "Catalogue",
+                                  "description": "Page 47 — Sensys 8675i hinge spec.",
+                                  "url": ""
+                                },
+                                {
+                                  "id": "rf-mr-4",
+                                  "name": "Material sample — PU Matte White",
+                                  "masterRef": 2,
+                                  "referenceType": "Physical",
+                                  "description": "Sample swatch on site, client signed off 22 Feb.",
+                                  "url": ""
+                                }
+                              ],
+                              "boqItems": [
+                                {
+                                  "id": "bq-mr-4",
+                                  "name": "PU lacquer joinery — sprayed",
+                                  "masterRef": 4,
+                                  "unit": "sqft",
+                                  "quantity": "128",
+                                  "rate": "480",
+                                  "category": "Joinery"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "el-mr-9",
+                              "name": "Wardrobe Internals",
+                              "masterRef": 10,
+                              "expanded": false,
+                              "specs": [],
+                              "checklists": [],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sp-mr-7",
+                      "name": "Children's Room",
+                      "masterRef": 7,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                },
+                {
+                  "id": "zn-mr-4",
+                  "name": "Wet Areas",
+                  "masterRef": 4,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-mr-8",
+                      "name": "Master Bathroom",
+                      "masterRef": 8,
+                      "expanded": false,
+                      "features": [
+                        {
+                          "id": "ft-mr-7",
+                          "name": "Sanitary Ware",
+                          "masterRef": 13,
+                          "expanded": false,
+                          "elements": [
+                            {
+                              "id": "el-mr-10",
+                              "name": "WC",
+                              "masterRef": 14,
+                              "expanded": false,
+                              "specs": [
+                                {
+                                  "id": "sc-mr-10",
+                                  "name": "Kohler Veil — Wall Hung WC",
+                                  "masterRef": 10,
+                                  "unit": "no",
+                                  "baseRate": "42000"
+                                }
+                              ],
+                              "checklists": [
+                                {
+                                  "id": "ch-mr-3",
+                                  "name": "Site QC — sanitary fitment",
+                                  "masterRef": 2,
+                                  "description": "Plumbing alignment, sealant quality, level check."
+                                }
+                              ],
+                              "drawings": [],
+                              "references": [],
+                              "boqItems": [
+                                {
+                                  "id": "bq-mr-5",
+                                  "name": "Kohler Veil WC — supplied & installed",
+                                  "masterRef": null,
+                                  "unit": "no",
+                                  "quantity": "1",
+                                  "rate": "42000",
+                                  "category": "Sanitary"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lv-mr-3",
+              "name": "Second Floor",
+              "masterRef": 3,
+              "levelType": "Upper",
+              "levelOrder": 2,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-mr-5",
+                  "name": "Private Areas",
+                  "masterRef": 5,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-mr-9",
+                      "name": "Guest Bedroom",
+                      "masterRef": 10,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-mr-10",
+                      "name": "Study",
+                      "masterRef": 11,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lv-mr-4",
+              "name": "Roof / Terrace",
+              "masterRef": 4,
+              "levelType": "Roof",
+              "levelOrder": 3,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-mr-6",
+                  "name": "Outdoor Areas",
+                  "masterRef": 7,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-mr-11",
+                      "name": "Garden",
+                      "masterRef": 14,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-mr-12",
+                      "name": "Terrace",
+                      "masterRef": 15,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "STD-2025-015",
+        "name": "Kavi Coffee — Bandra Flagship",
+        "category": "F&B",
+        "propertyType": "Café",
+        "siteCondition": "Bare Shell – Completed",
+        "serviceType": "Design + Technical Drawing + Consultation + Procurement",
+        "city": "Mumbai",
+        "state": "MH",
+        "startDate": "02 Feb 2026",
+        "expCompletion": "15 Jul 2026",
+        "currentStage": "Working Drawings",
+        "status": "on-track",
+        "progress": 58,
+        "pendingApprovals": 1,
+        "overdueTasks": 0,
+        "paymentDue": false,
+        "pm": "Devansh Iyer",
+        "pmInitials": "DI",
+        "client": "Kavi Hospitality LLP",
+        "accent": "#6B7355",
+        "_wizard": {
+          "primaryClientId": 2,
+          "onboardingAttentionTags": [
+            "Budget sensitive"
+          ],
+          "clientFlags": [
+            "Committee approval"
+          ],
+          "builtUpArea": "1850",
+          "numberOfLevels": "2",
+          "includedScope": "Full interior fitout — counter, seating, kitchen layout, lighting, signage.",
+          "decisionMakers": [
+            {
+              "name": "Karan Vij",
+              "role": "Founder",
+              "contact": "+91 98330 44556",
+              "email": "karan@kavi.coffee",
+              "commPref": [
+                "WhatsApp",
+                "Email"
+              ]
+            },
+            {
+              "name": "Anaya Vij",
+              "role": "Co-founder · F&B operations",
+              "contact": "+91 98330 88990",
+              "email": "anaya@kavi.coffee",
+              "commPref": [
+                "Email"
+              ]
+            }
+          ],
+          "externalStakeholders": [
+            {
+              "vendorId": 3,
+              "projectRole": "Espresso machines + grinders + bar equipment",
+              "projectNotes": "La Marzocco Linea PB selected. Lead time 12 weeks ex-Italy."
+            },
+            {
+              "vendorId": 6,
+              "projectRole": "Acoustic consultancy — café envelope",
+              "projectNotes": "Engaged for sound dampening on the high-ceiling seating area."
+            }
+          ],
+          "paymentTerms": [
+            {
+              "name": "Signing advance",
+              "linkedStage": "Onboarding",
+              "percentage": "20",
+              "amount": "350000",
+              "triggerCondition": "On signed contract",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Concept + DD",
+              "linkedStage": "Design Development",
+              "percentage": "40",
+              "amount": "700000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Working drawings",
+              "linkedStage": "Working Drawings",
+              "percentage": "30",
+              "amount": "525000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Handover",
+              "linkedStage": "Handover",
+              "percentage": "10",
+              "amount": "175000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            }
+          ],
+          "siteUpdates": [
+            {
+              "id": "su-kv-1",
+              "title": "Counter mockup approved by Kavi team",
+              "category": "Milestone",
+              "date": "2026-02-28",
+              "author": "Meher Kapoor (Designer)",
+              "spaceRef": "Customer Areas → Counter",
+              "photos": [
+                {
+                  "id": "ph-kv-1",
+                  "caption": "Counter mockup at workshop"
+                },
+                {
+                  "id": "ph-kv-2",
+                  "caption": "Brass inlay detail"
+                }
+              ],
+              "clientNotes": "The counter mockup was approved by your team in today's walkthrough. We're proceeding with full production. The brass inlay detail looks even better in person — final installation expected by end of March.",
+              "internalNotes": "Client loved it. Vendor needs to commit to the brass supplier (Pune lead-time concern). Worth pre-ordering the inlay strip if final go.",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "su-kv-2",
+              "title": "Mezzanine staircase — design revision required",
+              "category": "Issue",
+              "date": "2026-03-04",
+              "author": "Devansh Iyer (Site Manager)",
+              "spaceRef": "Mezzanine",
+              "photos": [],
+              "clientNotes": "During on-site review we found the original staircase design conflicts with the new BMC code on rise/tread proportions. Working on a revised design now — will have updated drawings to share by Friday. No timeline impact.",
+              "internalNotes": "Architect missed the BMC update from Jan 2026. Embarrassing. Revising drawings free of charge. Risk: client may ask why this wasn't caught — have the response ready.",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "comms": [
+            {
+              "id": "cm-kv-1",
+              "author": "Devansh Iyer (Site Manager)",
+              "body": "Counter mockup approved on Saturday. Brass inlay supplier (Pune) is the long-pole — need to commit by Wednesday or we slip cabinetry install.",
+              "timestamp": "2026-03-01T10:00:00.000Z",
+              "internalAnnotation": "",
+              "isClientVisible": false,
+              "isVendorVisible": false,
+              "isInternalOnly": true
+            },
+            {
+              "id": "cm-kv-2",
+              "author": "Meher Kapoor (Designer)",
+              "body": "Hi Kavi team — confirming the counter mockup signoff yesterday, thanks for making the time. We're proceeding with full production. Brass inlay strip ordered. Targeting end of March for the install. I'll share next milestone update by Friday.",
+              "timestamp": "2026-03-02T14:30:00.000Z",
+              "internalAnnotation": "",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "moms": [
+            {
+              "id": "mom-kv-1",
+              "title": "Counter mockup walkthrough + production go-ahead",
+              "type": "Client Review",
+              "date": "2026-03-01",
+              "time": "10:00",
+              "location": "Vendor workshop, Bhandup",
+              "attendees": [
+                {
+                  "id": "att-kv-1-1",
+                  "name": "Meher Kapoor (Designer)",
+                  "present": true
+                },
+                {
+                  "id": "att-kv-1-2",
+                  "name": "Devansh Iyer (Site Manager)",
+                  "present": true
+                },
+                {
+                  "id": "att-kv-1-3",
+                  "name": "Kavi (Founder)",
+                  "present": true
+                },
+                {
+                  "id": "att-kv-1-4",
+                  "name": "Joinery Vendor PM",
+                  "present": true
+                }
+              ],
+              "agendaItems": [
+                {
+                  "id": "ag-kv-1-1",
+                  "text": "Counter mockup review at workshop"
+                },
+                {
+                  "id": "ag-kv-1-2",
+                  "text": "Brass inlay detail finalisation"
+                },
+                {
+                  "id": "ag-kv-1-3",
+                  "text": "Production timeline + install slot"
+                }
+              ],
+              "decisions": [
+                {
+                  "id": "dc-kv-1-1",
+                  "text": "Counter mockup approved as-is. Full production cleared.",
+                  "linkedApprovalId": null
+                },
+                {
+                  "id": "dc-kv-1-2",
+                  "text": "Brass inlay strip — Pune supplier confirmed. Pre-order placed.",
+                  "linkedApprovalId": null
+                }
+              ],
+              "actionItems": [
+                {
+                  "id": "ai-kv-1-1",
+                  "text": "Place full PO for counter joinery production",
+                  "assignee": "External: Joinery Vendor",
+                  "dueDate": "2026-03-05",
+                  "linkedTaskId": null
+                },
+                {
+                  "id": "ai-kv-1-2",
+                  "text": "Confirm install date in cabinetry schedule",
+                  "assignee": "Team: Devansh Iyer (Site)",
+                  "dueDate": "2026-03-08",
+                  "linkedTaskId": null
+                }
+              ],
+              "clientNotes": "Counter mockup approved. Brass inlay locked. Production starts immediately, install targeted end of March.",
+              "internalNotes": "Vendor was nervous about the brass inlay timeline. Pre-ordering inlay was a good move — saved us a 2-week slip.",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "projectTasks": [
+            {
+              "id": "tk-kv-1",
+              "title": "Acoustic panel installation supervision",
+              "description": "Studio Acoustics arrives 12 May for ceiling baffles — site manager to be on-site for first day.",
+              "linkedStage": "Execution",
+              "linkedActivity": "Site coordination",
+              "assigneeId": 4,
+              "assigneeName": "Devansh Iyer",
+              "assignedById": 2,
+              "assignedAt": "2026-05-04",
+              "assignee": "Devansh Iyer",
+              "status": "todo",
+              "dueDate": "2026-05-12",
+              "createdOn": "2026-05-04",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-kv-2",
+              "title": "Espresso Italia — pre-installation site readiness check",
+              "description": "Confirm electrical rough-ins are aligned with La Marzocco machine spec sheet (3-phase, water tap location).",
+              "linkedStage": "Working Drawings",
+              "linkedActivity": "MEP coordination",
+              "assigneeId": 3,
+              "assigneeName": "Meher Kapoor",
+              "assignedById": 2,
+              "assignedAt": "2026-05-01",
+              "assignee": "Meher Kapoor",
+              "status": "in_progress",
+              "dueDate": "2026-05-06",
+              "createdOn": "2026-05-01",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-kv-3",
+              "title": "Brand signage final artwork — vendor handoff",
+              "description": "Send approved artwork to fabricator. Material: brushed brass, 14mm depth.",
+              "linkedStage": "Procurement",
+              "linkedActivity": "Vendor coordination",
+              "assigneeId": 2,
+              "assigneeName": "Riya Sharma",
+              "assignedById": 1,
+              "assignedAt": "2026-04-12",
+              "assignee": "Riya Sharma",
+              "status": "done",
+              "dueDate": "2026-04-20",
+              "createdOn": "2026-04-12",
+              "completedOn": "2026-04-18",
+              "masterRef": null,
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "projectApprovals": [
+            {
+              "id": "ap-kv-1",
+              "title": "Final wall paint colour — Pantone 4685C vs 4675C",
+              "typeName": "Spec Approval",
+              "linkedStage": "Working Drawings",
+              "linkedActivity": "Material specs",
+              "requestedFrom": "Karan Vij",
+              "raisedBy": "Meher Kapoor",
+              "status": "pending",
+              "clientFacing": "yes",
+              "dueDate": "2026-05-07",
+              "raisedOn": "2026-05-02",
+              "decisionDate": "",
+              "decisionNotes": "",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            },
+            {
+              "id": "ap-kv-2",
+              "title": "Counter joinery mockup signoff",
+              "typeName": "Stage Signoff",
+              "linkedStage": "Working Drawings",
+              "linkedActivity": "Joinery details",
+              "requestedFrom": "Karan Vij",
+              "raisedBy": "Riya Sharma",
+              "status": "approved",
+              "clientFacing": "yes",
+              "dueDate": "2026-03-15",
+              "raisedOn": "2026-03-08",
+              "decisionDate": "2026-03-14",
+              "decisionNotes": "Approved as-is. Brass inlay finish locked.",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "projectLevels": [
+            {
+              "id": "lv-kv-1",
+              "name": "Ground Floor",
+              "masterRef": 8,
+              "levelType": "Ground",
+              "levelOrder": 0,
+              "expanded": true,
+              "zones": [
+                {
+                  "id": "zn-kv-1",
+                  "name": "Customer Areas",
+                  "masterRef": 13,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-kv-1",
+                      "name": "Seating",
+                      "masterRef": 16,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-kv-2",
+                      "name": "Counter",
+                      "masterRef": 17,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-kv-3",
+                      "name": "Order Pickup",
+                      "masterRef": 18,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                },
+                {
+                  "id": "zn-kv-2",
+                  "name": "Service Areas",
+                  "masterRef": 14,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-kv-4",
+                      "name": "Kitchen",
+                      "masterRef": 19,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-kv-5",
+                      "name": "Dishwash",
+                      "masterRef": 20,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-kv-6",
+                      "name": "Storage",
+                      "masterRef": 21,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lv-kv-2",
+              "name": "Mezzanine",
+              "masterRef": 9,
+              "levelType": "Mezzanine",
+              "levelOrder": 1,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-kv-3",
+                  "name": "Back of House",
+                  "masterRef": 15,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-kv-7",
+                      "name": "Office",
+                      "masterRef": 22,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-kv-8",
+                      "name": "Staff Toilet",
+                      "masterRef": 23,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "STD-2025-016",
+        "name": "Lodha Park — 32A Penthouse",
+        "category": "Home Owner",
+        "propertyType": "Penthouse",
+        "siteCondition": "Greenfield – Not Built Yet",
+        "serviceType": "Design + Technical Drawing + Consultation",
+        "city": "Mumbai",
+        "state": "MH",
+        "startDate": "20 Feb 2026",
+        "expCompletion": "10 Dec 2026",
+        "currentStage": "Concept",
+        "status": "attention",
+        "progress": 18,
+        "pendingApprovals": 1,
+        "overdueTasks": 2,
+        "paymentDue": false,
+        "pm": "Riya Sharma",
+        "pmInitials": "RS",
+        "client": "Vikram Saraf",
+        "accent": "#A67C5A",
+        "_wizard": {
+          "primaryClientId": 3,
+          "onboardingAttentionTags": [
+            "Decision delay risk",
+            "Scope unclear"
+          ],
+          "clientFlags": [
+            "Slow decision maker",
+            "Scope unclear"
+          ],
+          "builtUpArea": "4800",
+          "numberOfLevels": "3",
+          "decisionMakers": [
+            {
+              "name": "Vikram Saraf",
+              "role": "Owner",
+              "contact": "+91 98191 33445",
+              "email": "vikram@sarafgrp.com",
+              "commPref": [
+                "Email",
+                "Call"
+              ]
+            }
+          ],
+          "externalStakeholders": [],
+          "paymentTerms": [],
+          "projectTasks": [
+            {
+              "id": "tk-ld-1",
+              "title": "Schedule layout review meeting with Vikram",
+              "description": "Final 3 layout options ready — Vikram unresponsive for 2 weeks. Try direct call this time, not email.",
+              "linkedStage": "Concept",
+              "linkedActivity": "Client presentation",
+              "assigneeId": 2,
+              "assigneeName": "Riya Sharma",
+              "assignedById": 1,
+              "assignedAt": "2026-04-08",
+              "assignee": "Riya Sharma",
+              "status": "todo",
+              "dueDate": "2026-04-20",
+              "createdOn": "2026-04-08",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": false,
+              "isInternalOnly": true
+            },
+            {
+              "id": "tk-ld-2",
+              "title": "Document scope ambiguity points for client signoff",
+              "description": "Vikram unclear on whether terrace landscaping is in or out of scope. Document 5 ambiguous areas.",
+              "linkedStage": "Onboarding",
+              "linkedActivity": "Scope definition",
+              "assigneeId": 3,
+              "assigneeName": "Meher Kapoor",
+              "assignedById": 2,
+              "assignedAt": "2026-04-15",
+              "assignee": "Meher Kapoor",
+              "status": "in_progress",
+              "dueDate": "2026-04-25",
+              "createdOn": "2026-04-15",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": false,
+              "isInternalOnly": true
+            }
+          ],
+          "projectApprovals": [
+            {
+              "id": "ap-ld-1",
+              "title": "Final layout option — Option A (split level) vs B (open plan)",
+              "typeName": "Layout Approval",
+              "linkedStage": "Concept",
+              "linkedActivity": "Client presentation",
+              "requestedFrom": "Vikram Saraf",
+              "raisedBy": "Riya Sharma",
+              "status": "pending",
+              "clientFacing": "yes",
+              "dueDate": "2026-04-15",
+              "raisedOn": "2026-03-28",
+              "decisionDate": "",
+              "decisionNotes": "",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "projectLevels": [
+            {
+              "id": "lv-ld-1",
+              "name": "Lower Level",
+              "masterRef": 5,
+              "levelType": "Ground",
+              "levelOrder": 0,
+              "expanded": true,
+              "zones": [
+                {
+                  "id": "zn-ld-1",
+                  "name": "Public Areas",
+                  "masterRef": 8,
+                  "expanded": false,
+                  "spaces": []
+                },
+                {
+                  "id": "zn-ld-2",
+                  "name": "Wet Areas",
+                  "masterRef": 9,
+                  "expanded": false,
+                  "spaces": []
+                }
+              ]
+            },
+            {
+              "id": "lv-ld-2",
+              "name": "Upper Level",
+              "masterRef": 6,
+              "levelType": "Upper",
+              "levelOrder": 1,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-ld-3",
+                  "name": "Private Areas",
+                  "masterRef": 10,
+                  "expanded": false,
+                  "spaces": []
+                },
+                {
+                  "id": "zn-ld-4",
+                  "name": "Wet Areas",
+                  "masterRef": 11,
+                  "expanded": false,
+                  "spaces": []
+                }
+              ]
+            },
+            {
+              "id": "lv-ld-3",
+              "name": "Terrace",
+              "masterRef": 7,
+              "levelType": "Roof",
+              "levelOrder": 2,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-ld-5",
+                  "name": "Outdoor / Terrace",
+                  "masterRef": 12,
+                  "expanded": false,
+                  "spaces": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "STD-2025-017",
+        "name": "Tata Capital — Lower Parel HO",
+        "category": "Offices",
+        "propertyType": "Corporate HQ/HO",
+        "siteCondition": "Under Construction",
+        "serviceType": "Design + Technical Drawing + Consultation + Project Management",
+        "city": "Mumbai",
+        "state": "MH",
+        "startDate": "08 Mar 2026",
+        "expCompletion": "22 Jan 2027",
+        "currentStage": "Onboarding",
+        "status": "new",
+        "progress": 6,
+        "pendingApprovals": 2,
+        "overdueTasks": 0,
+        "paymentDue": false,
+        "pm": "Meher Kapoor",
+        "pmInitials": "MK",
+        "client": "Tata Capital — Workplace",
+        "accent": "#1A1815",
+        "_wizard": {
+          "primaryClientId": 4,
+          "onboardingAttentionTags": [
+            "Multiple stakeholders",
+            "Measurement pending"
+          ],
+          "clientFlags": [
+            "Committee approval",
+            "Multiple stakeholders"
+          ],
+          "builtUpArea": "42000",
+          "numberOfLevels": "4",
+          "decisionMakers": [
+            {
+              "name": "Pranav Desai",
+              "role": "VP Workplace",
+              "contact": "+91 22 6606 1500",
+              "email": "pranav.desai@tatacapital.com",
+              "commPref": [
+                "Email"
+              ]
+            },
+            {
+              "name": "Workplace Committee",
+              "role": "Final approval body",
+              "contact": "",
+              "email": "workplace.cmte@tatacapital.com",
+              "commPref": [
+                "Email"
+              ]
+            }
+          ],
+          "externalStakeholders": [
+            {
+              "vendorId": 4,
+              "projectRole": "PMC managing project on Tata Capital behalf",
+              "projectNotes": "All studio communication routed through C&W PM for invoicing and approvals."
+            }
+          ],
+          "paymentTerms": [],
+          "projectTasks": [
+            {
+              "id": "tk-tc-1",
+              "title": "Submit final concept package to Workplace Committee",
+              "description": "Package includes: floor plans, mood boards, finishes spec, BOQ summary. Committee meets quarterly — next slot is May 10.",
+              "linkedStage": "Concept",
+              "linkedActivity": "Stakeholder presentation",
+              "assigneeId": 2,
+              "assigneeName": "Riya Sharma",
+              "assignedById": 1,
+              "assignedAt": "2026-04-25",
+              "assignee": "Riya Sharma",
+              "status": "in_progress",
+              "dueDate": "2026-05-08",
+              "createdOn": "2026-04-25",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-tc-2",
+              "title": "Coordinate as-built drawing review with C&W",
+              "description": "PMC needs to verify our drawings match site reality before committee presentation.",
+              "linkedStage": "Onboarding",
+              "linkedActivity": "Site measurement",
+              "assigneeId": 4,
+              "assigneeName": "Devansh Iyer",
+              "assignedById": 2,
+              "assignedAt": "2026-04-22",
+              "assignee": "Devansh Iyer",
+              "status": "todo",
+              "dueDate": "2026-05-05",
+              "createdOn": "2026-04-22",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "projectApprovals": [
+            {
+              "id": "ap-tc-1",
+              "title": "Concept design — Workplace Committee signoff",
+              "typeName": "Stage Signoff",
+              "linkedStage": "Concept",
+              "linkedActivity": "Stakeholder presentation",
+              "requestedFrom": "Workplace Committee",
+              "raisedBy": "Riya Sharma",
+              "status": "pending",
+              "clientFacing": "yes",
+              "dueDate": "2026-05-10",
+              "raisedOn": "2026-04-25",
+              "decisionDate": "",
+              "decisionNotes": "",
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "ap-tc-2",
+              "title": "Site measurement plan — PMC clearance",
+              "typeName": "Process Approval",
+              "linkedStage": "Onboarding",
+              "linkedActivity": "Site measurement",
+              "requestedFrom": "Pranav Desai",
+              "raisedBy": "Devansh Iyer",
+              "status": "pending",
+              "clientFacing": "no",
+              "dueDate": "2026-05-04",
+              "raisedOn": "2026-04-28",
+              "decisionDate": "",
+              "decisionNotes": "",
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "projectLevels": [
+            {
+              "id": "lv-tc-1",
+              "name": "Ground Floor",
+              "masterRef": 10,
+              "levelType": "Ground",
+              "levelOrder": 0,
+              "expanded": true,
+              "zones": [
+                {
+                  "id": "zn-tc-1",
+                  "name": "Reception & Lobby",
+                  "masterRef": 16,
+                  "expanded": false,
+                  "spaces": []
+                },
+                {
+                  "id": "zn-tc-2",
+                  "name": "Cafeteria",
+                  "masterRef": 17,
+                  "expanded": false,
+                  "spaces": []
+                }
+              ]
+            },
+            {
+              "id": "lv-tc-2",
+              "name": "1st Floor",
+              "masterRef": 11,
+              "levelType": "Upper",
+              "levelOrder": 1,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-tc-3",
+                  "name": "Workspace",
+                  "masterRef": 18,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-tc-1",
+                      "name": "Open Workstations",
+                      "masterRef": 24,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-tc-2",
+                      "name": "Phone Booths",
+                      "masterRef": 25,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-tc-3",
+                      "name": "Collaboration Zones",
+                      "masterRef": 26,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lv-tc-3",
+              "name": "2nd Floor",
+              "masterRef": 12,
+              "levelType": "Upper",
+              "levelOrder": 2,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-tc-4",
+                  "name": "Meeting Rooms",
+                  "masterRef": 19,
+                  "expanded": false,
+                  "spaces": []
+                }
+              ]
+            },
+            {
+              "id": "lv-tc-4",
+              "name": "3rd Floor",
+              "masterRef": 13,
+              "levelType": "Upper",
+              "levelOrder": 3,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-tc-5",
+                  "name": "Cabins",
+                  "masterRef": 20,
+                  "expanded": false,
+                  "spaces": []
+                },
+                {
+                  "id": "zn-tc-6",
+                  "name": "Service Areas",
+                  "masterRef": 21,
+                  "expanded": false,
+                  "spaces": []
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "STD-2025-013",
+        "name": "Hiranandani Estate — Tower B Lobby",
+        "category": "Developer",
+        "propertyType": "High Rise",
+        "siteCondition": "Bare Shell – Completed",
+        "serviceType": "Design + Technical Drawing + Consultation + Construction Administration",
+        "city": "Thane",
+        "state": "MH",
+        "startDate": "18 Nov 2025",
+        "expCompletion": "30 May 2026",
+        "currentStage": "Site Execution",
+        "status": "on-track",
+        "progress": 73,
+        "pendingApprovals": 0,
+        "overdueTasks": 0,
+        "paymentDue": true,
+        "pm": "Devansh Iyer",
+        "pmInitials": "DI",
+        "client": "Hiranandani Communities",
+        "accent": "#B4593C",
+        "_wizard": {
+          "primaryClientId": 5,
+          "onboardingAttentionTags": [],
+          "clientFlags": [
+            "Payment person different"
+          ],
+          "builtUpArea": "3200",
+          "numberOfLevels": "1",
+          "decisionMakers": [
+            {
+              "name": "Sanjay Hiranandani",
+              "role": "Director",
+              "contact": "+91 22 2576 6464",
+              "email": "sanjay@hiranandani.in",
+              "commPref": [
+                "Email"
+              ]
+            }
+          ],
+          "externalStakeholders": [
+            {
+              "vendorId": 5,
+              "projectRole": "Site execution + civil",
+              "projectNotes": "SP team on site daily; weekly progress reviews on Wednesdays."
+            }
+          ],
+          "paymentTerms": [
+            {
+              "name": "Site execution",
+              "linkedStage": "Site Execution",
+              "percentage": "60",
+              "amount": "1800000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Snag list closure",
+              "linkedStage": "Snag List",
+              "percentage": "30",
+              "amount": "900000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Handover",
+              "linkedStage": "Handover",
+              "percentage": "10",
+              "amount": "300000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            }
+          ],
+          "projectTasks": [
+            {
+              "id": "tk-hr-1",
+              "title": "Snag list compilation — final walkthrough",
+              "description": "Walk lobby with Sanjay before handover. Document every paint touch-up, joinery edge, lighting alignment.",
+              "linkedStage": "Snag List",
+              "linkedActivity": "Site walkthrough",
+              "assigneeId": 4,
+              "assigneeName": "Devansh Iyer",
+              "assignedById": 2,
+              "assignedAt": "2026-04-30",
+              "assignee": "Devansh Iyer",
+              "status": "todo",
+              "dueDate": "2026-05-18",
+              "createdOn": "2026-04-30",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": true,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-hr-2",
+              "title": "Coordinate handover documentation pack",
+              "description": "Compile warranty cards, vendor contacts, AMC details for all installed equipment.",
+              "linkedStage": "Handover",
+              "linkedActivity": "Documentation",
+              "assigneeId": 2,
+              "assigneeName": "Riya Sharma",
+              "assignedById": 1,
+              "assignedAt": "2026-05-01",
+              "assignee": "Riya Sharma",
+              "status": "todo",
+              "dueDate": "2026-05-25",
+              "createdOn": "2026-05-01",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "projectApprovals": [
+            {
+              "id": "ap-hr-1",
+              "title": "Site execution stage signoff — payment release ₹18L",
+              "typeName": "Payment Release",
+              "linkedStage": "Site Execution",
+              "linkedActivity": "Stage close-out",
+              "requestedFrom": "Sanjay Hiranandani",
+              "raisedBy": "Devansh Iyer",
+              "status": "approved",
+              "clientFacing": "yes",
+              "dueDate": "2026-04-25",
+              "raisedOn": "2026-04-18",
+              "decisionDate": "2026-04-22",
+              "decisionNotes": "Approved. Payment processed via NEFT.",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "projectLevels": [
+            {
+              "id": "lv-hr-1",
+              "name": "Tower B Lobby Level",
+              "masterRef": null,
+              "levelType": "Ground",
+              "levelOrder": 0,
+              "expanded": true,
+              "zones": [
+                {
+                  "id": "zn-hr-1",
+                  "name": "Public Areas",
+                  "masterRef": null,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-hr-1",
+                      "name": "Main Lobby",
+                      "masterRef": null,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-hr-2",
+                      "name": "Reception Counter",
+                      "masterRef": null,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-hr-3",
+                      "name": "Waiting Area",
+                      "masterRef": null,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "STD-2025-012",
+        "name": "Singhania Farmhouse — Alibaug",
+        "category": "Home Owner",
+        "propertyType": "Farm Houses",
+        "siteCondition": "Styling / Furnishing Only",
+        "serviceType": "Design + Technical Drawing + Consultation + Procurement",
+        "city": "Alibaug",
+        "state": "MH",
+        "startDate": "05 Oct 2025",
+        "expCompletion": "12 Apr 2026",
+        "currentStage": "Procurement",
+        "status": "on-track",
+        "progress": 64,
+        "pendingApprovals": 1,
+        "overdueTasks": 1,
+        "paymentDue": false,
+        "pm": "Meher Kapoor",
+        "pmInitials": "MK",
+        "client": "Aditi Singhania",
+        "accent": "#6B7355",
+        "_wizard": {
+          "primaryClientId": 6,
+          "onboardingAttentionTags": [
+            "Site access risk"
+          ],
+          "clientFlags": [
+            "High urgency"
+          ],
+          "builtUpArea": "3500",
+          "numberOfLevels": "2",
+          "decisionMakers": [
+            {
+              "name": "Aditi Singhania",
+              "role": "Owner",
+              "contact": "+91 98203 77889",
+              "email": "aditi@singhaniagrp.com",
+              "commPref": [
+                "WhatsApp",
+                "Call"
+              ]
+            }
+          ],
+          "externalStakeholders": [
+            {
+              "vendorId": 1,
+              "projectRole": "Civil + finishing — Mumbai branch",
+              "projectNotes": "Same vendor as Marwah project. Atlas knows our spec standards."
+            }
+          ],
+          "paymentTerms": [
+            {
+              "name": "Procurement advance",
+              "linkedStage": "Procurement",
+              "percentage": "50",
+              "amount": "750000",
+              "triggerCondition": "On stage start",
+              "reminderEnabled": false,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Final styling",
+              "linkedStage": "Handover",
+              "percentage": "50",
+              "amount": "750000",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            }
+          ],
+          "projectTasks": [
+            {
+              "id": "tk-sg-1",
+              "title": "Coordinate Alibaug ferry transport for procured pieces",
+              "description": "Furniture batch arrives Mumbai port 14 May. Need ferry coordination to avoid 3-day land detour.",
+              "linkedStage": "Procurement",
+              "linkedActivity": "Logistics",
+              "assigneeId": 4,
+              "assigneeName": "Devansh Iyer",
+              "assignedById": 3,
+              "assignedAt": "2026-05-02",
+              "assignee": "Devansh Iyer",
+              "status": "in_progress",
+              "dueDate": "2026-05-14",
+              "createdOn": "2026-05-02",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-sg-2",
+              "title": "Final fabric selection — drawing room sofas",
+              "description": "Aditi reviewing 4 fabric swatches. Need decision before factory production starts.",
+              "linkedStage": "Procurement",
+              "linkedActivity": "Material specs",
+              "assigneeId": 3,
+              "assigneeName": "Meher Kapoor",
+              "assignedById": 1,
+              "assignedAt": "2026-05-01",
+              "assignee": "Meher Kapoor",
+              "status": "todo",
+              "dueDate": "2026-05-09",
+              "createdOn": "2026-05-01",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            },
+            {
+              "id": "tk-sg-3",
+              "title": "Site readiness check — power + plumbing for installations",
+              "description": "Old farmhouse infra. Need electrician visit to confirm load capacity for new lighting + AC units.",
+              "linkedStage": "Site Execution",
+              "linkedActivity": "MEP coordination",
+              "assigneeId": 4,
+              "assigneeName": "Devansh Iyer",
+              "assignedById": 3,
+              "assignedAt": "2026-04-20",
+              "assignee": "Devansh Iyer",
+              "status": "blocked",
+              "dueDate": "2026-04-30",
+              "createdOn": "2026-04-20",
+              "completedOn": "",
+              "masterRef": null,
+              "isClientVisible": false,
+              "isVendorVisible": true,
+              "isInternalOnly": false
+            }
+          ],
+          "projectApprovals": [
+            {
+              "id": "ap-sg-1",
+              "title": "Drawing room sofa fabric — final selection",
+              "typeName": "Spec Approval",
+              "linkedStage": "Procurement",
+              "linkedActivity": "Material specs",
+              "requestedFrom": "Aditi Singhania",
+              "raisedBy": "Meher Kapoor",
+              "status": "pending",
+              "clientFacing": "yes",
+              "dueDate": "2026-05-08",
+              "raisedOn": "2026-04-28",
+              "decisionDate": "",
+              "decisionNotes": "",
+              "isClientVisible": true,
+              "isVendorVisible": false,
+              "isInternalOnly": false
+            }
+          ],
+          "projectLevels": [
+            {
+              "id": "lv-sg-1",
+              "name": "Ground Floor",
+              "masterRef": 1,
+              "levelType": "Ground",
+              "levelOrder": 0,
+              "expanded": true,
+              "zones": [
+                {
+                  "id": "zn-sg-1",
+                  "name": "Public Areas",
+                  "masterRef": 1,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-sg-1",
+                      "name": "Living Room",
+                      "masterRef": 2,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-sg-2",
+                      "name": "Dining",
+                      "masterRef": 3,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                },
+                {
+                  "id": "zn-sg-2",
+                  "name": "Wet Areas",
+                  "masterRef": 2,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-sg-3",
+                      "name": "Kitchen",
+                      "masterRef": 5,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lv-sg-2",
+              "name": "First Floor",
+              "masterRef": 2,
+              "levelType": "Upper",
+              "levelOrder": 1,
+              "expanded": false,
+              "zones": [
+                {
+                  "id": "zn-sg-3",
+                  "name": "Private Areas",
+                  "masterRef": 3,
+                  "expanded": false,
+                  "spaces": [
+                    {
+                      "id": "sp-sg-4",
+                      "name": "Master Bedroom",
+                      "masterRef": 6,
+                      "expanded": false,
+                      "features": []
+                    },
+                    {
+                      "id": "sp-sg-5",
+                      "name": "Children's Room",
+                      "masterRef": 7,
+                      "expanded": false,
+                      "features": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "masters": {
+      "MasterProjectCategory": [
+        {
+          "id": 1,
+          "value": "Home Owner"
+        },
+        {
+          "id": 2,
+          "value": "Developer"
+        },
+        {
+          "id": 3,
+          "value": "Offices"
+        },
+        {
+          "id": 4,
+          "value": "Hospitality & Leisure"
+        },
+        {
+          "id": 5,
+          "value": "Retail"
+        },
+        {
+          "id": 6,
+          "value": "Health Care"
+        },
+        {
+          "id": 7,
+          "value": "F&B"
+        },
+        {
+          "id": 8,
+          "value": "Events & Exhibitions"
+        },
+        {
+          "id": 9,
+          "value": "Institutional"
+        },
+        {
+          "id": 10,
+          "value": "Industrial"
+        },
+        {
+          "id": 11,
+          "value": "Civic, Culture & Community"
+        },
+        {
+          "id": 12,
+          "value": "Public Utility"
+        }
+      ],
+      "MasterPropertyType": [
+        {
+          "id": 1,
+          "value": "Flat",
+          "category": "Home Owner"
+        },
+        {
+          "id": 2,
+          "value": "Villa",
+          "category": "Home Owner"
+        },
+        {
+          "id": 3,
+          "value": "Luxury Apartment",
+          "category": "Home Owner"
+        },
+        {
+          "id": 4,
+          "value": "Penthouse",
+          "category": "Home Owner"
+        },
+        {
+          "id": 5,
+          "value": "Farm Houses",
+          "category": "Home Owner"
+        },
+        {
+          "id": 6,
+          "value": "High Rise",
+          "category": "Developer"
+        },
+        {
+          "id": 7,
+          "value": "Corporate HQ/HO",
+          "category": "Offices"
+        },
+        {
+          "id": 8,
+          "value": "Corporate Regional",
+          "category": "Offices"
+        },
+        {
+          "id": 9,
+          "value": "SMB Single Floor",
+          "category": "Offices"
+        },
+        {
+          "id": 10,
+          "value": "SMB Building",
+          "category": "Offices"
+        },
+        {
+          "id": 11,
+          "value": "Café",
+          "category": "F&B"
+        },
+        {
+          "id": 12,
+          "value": "QSR",
+          "category": "F&B"
+        },
+        {
+          "id": 13,
+          "value": "Clinic",
+          "category": "Health Care"
+        },
+        {
+          "id": 14,
+          "value": "Hospital",
+          "category": "Health Care"
+        },
+        {
+          "id": 15,
+          "value": "Boutique Showroom",
+          "category": "Retail"
+        },
+        {
+          "id": 16,
+          "value": "College",
+          "category": "Institutional"
+        },
+        {
+          "id": 17,
+          "value": "Factory",
+          "category": "Industrial"
+        },
+        {
+          "id": 18,
+          "value": "Theatres",
+          "category": "Civic, Culture & Community"
+        },
+        {
+          "id": 19,
+          "value": "Museums",
+          "category": "Civic, Culture & Community"
+        },
+        {
+          "id": 20,
+          "value": "Memorial",
+          "category": "Civic, Culture & Community"
+        },
+        {
+          "id": 21,
+          "value": "Religious Spaces",
+          "category": "Civic, Culture & Community"
+        },
+        {
+          "id": 22,
+          "value": "Airport",
+          "category": "Public Utility"
+        },
+        {
+          "id": 23,
+          "value": "Railway Stations",
+          "category": "Public Utility"
+        },
+        {
+          "id": 24,
+          "value": "Metro Stations",
+          "category": "Public Utility"
+        },
+        {
+          "id": 25,
+          "value": "Landport",
+          "category": "Public Utility"
+        },
+        {
+          "id": 26,
+          "value": "Sea Port",
+          "category": "Public Utility"
+        }
+      ],
+      "MasterSiteCondition": [
+        {
+          "id": 1,
+          "value": "Greenfield – Not Built Yet",
+          "desc": "Full design freedom, no physical constraints."
+        },
+        {
+          "id": 2,
+          "value": "Under Construction",
+          "desc": "Structure ongoing, changes possible with coordination."
+        },
+        {
+          "id": 3,
+          "value": "Bare Shell – Completed",
+          "desc": "Structure fixed, interiors not done."
+        },
+        {
+          "id": 4,
+          "value": "Brownfield – Renovation (Layout Changes Possible)",
+          "desc": "Existing space, walls/services can be modified."
+        },
+        {
+          "id": 5,
+          "value": "Brownfield – Renovation (Layout Fixed)",
+          "desc": "Existing space, minimal or no layout changes."
+        },
+        {
+          "id": 6,
+          "value": "Styling / Furnishing Only",
+          "desc": "No civil work, only furniture, decor, lighting."
+        }
+      ],
+      "MasterServiceTypes": [
+        {
+          "id": 1,
+          "value": "Design + Technical Drawing"
+        },
+        {
+          "id": 2,
+          "value": "Design + Technical Drawing + Consultation"
+        },
+        {
+          "id": 3,
+          "value": "Design + Technical Drawing + Consultation + Procurement"
+        },
+        {
+          "id": 4,
+          "value": "Design + Technical Drawing + Consultation + Construction Administration"
+        },
+        {
+          "id": 5,
+          "value": "Design + Technical Drawing + Consultation + Project Management"
+        },
+        {
+          "id": 6,
+          "value": "Design + Build (Turnkey)"
+        }
+      ],
+      "MasterClientFlags": [
+        {
+          "id": 1,
+          "value": "Slow decision maker"
+        },
+        {
+          "id": 2,
+          "value": "Budget sensitive"
+        },
+        {
+          "id": 3,
+          "value": "Multiple stakeholders"
+        },
+        {
+          "id": 4,
+          "value": "High urgency"
+        },
+        {
+          "id": 5,
+          "value": "Scope unclear"
+        },
+        {
+          "id": 6,
+          "value": "Family approval required"
+        },
+        {
+          "id": 7,
+          "value": "Committee approval"
+        },
+        {
+          "id": 8,
+          "value": "Payment person different"
+        }
+      ],
+      "MasterOnboardingAttentionTags": [
+        {
+          "id": 1,
+          "value": "Slow decision maker"
+        },
+        {
+          "id": 2,
+          "value": "Budget sensitive"
+        },
+        {
+          "id": 3,
+          "value": "Multiple stakeholders"
+        },
+        {
+          "id": 4,
+          "value": "High urgency"
+        },
+        {
+          "id": 5,
+          "value": "Scope unclear"
+        },
+        {
+          "id": 6,
+          "value": "Payment dependency"
+        },
+        {
+          "id": 7,
+          "value": "Decision delay risk"
+        },
+        {
+          "id": 8,
+          "value": "Site access risk"
+        },
+        {
+          "id": 9,
+          "value": "Measurement pending"
+        }
+      ],
+      "MasterWorkflowStages": [
+        {
+          "id": 1,
+          "value": "Onboarding",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 2,
+          "value": "Concept",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 3,
+          "value": "Design Development",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 4,
+          "value": "Client Approval",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 5,
+          "value": "Working Drawings",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 6,
+          "value": "BOQ",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 7,
+          "value": "Handover",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 8,
+          "value": "Completed",
+          "linkedServiceType": ""
+        },
+        {
+          "id": 9,
+          "value": "Procurement",
+          "linkedServiceType": "Design + Build (Turnkey)"
+        },
+        {
+          "id": 10,
+          "value": "Site Execution",
+          "linkedServiceType": "Design + Build (Turnkey)"
+        },
+        {
+          "id": 11,
+          "value": "Snag List",
+          "linkedServiceType": "Design + Build (Turnkey)"
+        },
+        {
+          "id": 12,
+          "value": "Procurement",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Procurement"
+        },
+        {
+          "id": 13,
+          "value": "Construction Administration",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Construction Administration"
+        },
+        {
+          "id": 14,
+          "value": "Phased Site Delivery",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Project Management"
+        }
+      ],
+      "MasterActivities": [
+        {
+          "id": 1,
+          "value": "Kickoff & Briefing",
+          "linkedServiceType": "",
+          "linkedStage": "Onboarding",
+          "description": "Initial client meeting, scope confirmation, contract signing."
+        },
+        {
+          "id": 2,
+          "value": "Site Survey",
+          "linkedServiceType": "",
+          "linkedStage": "Onboarding",
+          "description": "Physical measurement, photographs, site condition documentation."
+        },
+        {
+          "id": 3,
+          "value": "Design Brief Capture",
+          "linkedServiceType": "",
+          "linkedStage": "Onboarding",
+          "description": "Document client preferences, lifestyle, must-haves and constraints."
+        },
+        {
+          "id": 4,
+          "value": "Mood Boards",
+          "linkedServiceType": "",
+          "linkedStage": "Concept",
+          "description": "Visual direction — colors, materials, references, feeling."
+        },
+        {
+          "id": 5,
+          "value": "Layout Options",
+          "linkedServiceType": "",
+          "linkedStage": "Concept",
+          "description": "2-3 alternative floor plans for client review."
+        },
+        {
+          "id": 6,
+          "value": "Material Direction",
+          "linkedServiceType": "",
+          "linkedStage": "Concept",
+          "description": "Initial material library — finishes, fabrics, stone, wood samples."
+        },
+        {
+          "id": 7,
+          "value": "Volumetric 3D",
+          "linkedServiceType": "",
+          "linkedStage": "Concept",
+          "description": "Quick volumetric renders for spatial feel — not photorealistic."
+        },
+        {
+          "id": 8,
+          "value": "Cost Envelope",
+          "linkedServiceType": "",
+          "linkedStage": "Concept",
+          "description": "Order-of-magnitude budget estimate to validate concept feasibility."
+        },
+        {
+          "id": 9,
+          "value": "Detailed Layouts",
+          "linkedServiceType": "",
+          "linkedStage": "Design Development",
+          "description": "Final floor plans with all dimensions, fixtures, equipment placement."
+        },
+        {
+          "id": 10,
+          "value": "Material Library",
+          "linkedServiceType": "",
+          "linkedStage": "Design Development",
+          "description": "Comprehensive specification — every finish, every supplier, every code."
+        },
+        {
+          "id": 11,
+          "value": "Photoreal 3D",
+          "linkedServiceType": "",
+          "linkedStage": "Design Development",
+          "description": "Photorealistic visualisations of key spaces for client signoff."
+        },
+        {
+          "id": 12,
+          "value": "Joinery & Furniture Design",
+          "linkedServiceType": "",
+          "linkedStage": "Design Development",
+          "description": "Custom millwork, built-ins, FF&E specifications."
+        },
+        {
+          "id": 13,
+          "value": "Lighting Plan",
+          "linkedServiceType": "",
+          "linkedStage": "Design Development",
+          "description": "Reflected ceiling plan, fixture selection, switching/control logic."
+        },
+        {
+          "id": 14,
+          "value": "Architectural Drawings",
+          "linkedServiceType": "",
+          "linkedStage": "Working Drawings",
+          "description": "Plans, elevations, sections at 1:50 / 1:25."
+        },
+        {
+          "id": 15,
+          "value": "Joinery Detail Drawings",
+          "linkedServiceType": "",
+          "linkedStage": "Working Drawings",
+          "description": "Detailed shop drawings for every custom joinery piece."
+        },
+        {
+          "id": 16,
+          "value": "MEP Coordination",
+          "linkedServiceType": "",
+          "linkedStage": "Working Drawings",
+          "description": "Electrical, plumbing, HVAC coordination drawings."
+        },
+        {
+          "id": 17,
+          "value": "Quantity Take-off",
+          "linkedServiceType": "",
+          "linkedStage": "BOQ",
+          "description": "Item-by-item quantification from drawings."
+        },
+        {
+          "id": 18,
+          "value": "Vendor Quotation",
+          "linkedServiceType": "",
+          "linkedStage": "BOQ",
+          "description": "Get quotes from approved vendors for each line item."
+        },
+        {
+          "id": 19,
+          "value": "Final Costing",
+          "linkedServiceType": "",
+          "linkedStage": "BOQ",
+          "description": "Apply markup, finalise client-facing BOQ document."
+        },
+        {
+          "id": 20,
+          "value": "Vendor Selection",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Procurement",
+          "description": "Final vendor shortlisting and PO award."
+        },
+        {
+          "id": 21,
+          "value": "PO Issuance & Tracking",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Procurement",
+          "description": "Issue purchase orders and track lead times."
+        },
+        {
+          "id": 22,
+          "value": "Sample Approvals",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Procurement",
+          "description": "Physical sample sign-off before bulk order."
+        },
+        {
+          "id": 23,
+          "value": "Civil Works",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Site Execution",
+          "description": "Demolition, masonry, plastering, structural modifications."
+        },
+        {
+          "id": 24,
+          "value": "Joinery Installation",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Site Execution",
+          "description": "Custom millwork installation and finishing."
+        },
+        {
+          "id": 25,
+          "value": "Finishes & Painting",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Site Execution",
+          "description": "Wall finishes, flooring, painting."
+        },
+        {
+          "id": 26,
+          "value": "MEP Installation",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Site Execution",
+          "description": "Electrical, plumbing, HVAC installation and commissioning."
+        },
+        {
+          "id": 27,
+          "value": "FF&E Install & Styling",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Site Execution",
+          "description": "Furniture, fixtures, equipment placement; final styling."
+        },
+        {
+          "id": 28,
+          "value": "Snag Walkthrough",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Snag List",
+          "description": "Joint walkthrough with client to log defects."
+        },
+        {
+          "id": 29,
+          "value": "Snag Closure",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "linkedStage": "Snag List",
+          "description": "Fix flagged items and re-inspection."
+        },
+        {
+          "id": 30,
+          "value": "Documentation Handover",
+          "linkedServiceType": "",
+          "linkedStage": "Handover",
+          "description": "Warranty documents, maintenance manuals, vendor contacts."
+        },
+        {
+          "id": 31,
+          "value": "Final Photoshoot",
+          "linkedServiceType": "",
+          "linkedStage": "Handover",
+          "description": "Professional photography for studio portfolio and client records."
+        }
+      ],
+      "MasterDeliverables": [
+        {
+          "id": 1,
+          "value": "3 Mood Boards (option set)",
+          "linkedActivity": "Mood Boards",
+          "format": "Board",
+          "clientFacing": "yes",
+          "description": "Three direction options for client to choose between."
+        },
+        {
+          "id": 2,
+          "value": "Material Reference Sheet",
+          "linkedActivity": "Mood Boards",
+          "format": "Document",
+          "clientFacing": "yes",
+          "description": "Single sheet summarising materials seen across mood boards."
+        },
+        {
+          "id": 3,
+          "value": "2 Floor Plan Options",
+          "linkedActivity": "Layout Options",
+          "format": "Drawing",
+          "clientFacing": "yes",
+          "description": "Two layout alternatives at 1:100 for client review."
+        },
+        {
+          "id": 4,
+          "value": "Material Library Box",
+          "linkedActivity": "Material Direction",
+          "format": "Sample",
+          "clientFacing": "yes",
+          "description": "Physical samples of every key finish and fabric."
+        },
+        {
+          "id": 5,
+          "value": "Volumetric 3D Walkthrough",
+          "linkedActivity": "Volumetric 3D",
+          "format": "Render",
+          "clientFacing": "yes",
+          "description": "Quick volumetric renders showing spatial relationships."
+        },
+        {
+          "id": 6,
+          "value": "Concept Cost Estimate",
+          "linkedActivity": "Cost Envelope",
+          "format": "Document",
+          "clientFacing": "yes",
+          "description": "Order-of-magnitude budget for client to validate against pocket."
+        },
+        {
+          "id": 7,
+          "value": "Final Floor Plan Set",
+          "linkedActivity": "Detailed Layouts",
+          "format": "Drawing",
+          "clientFacing": "yes",
+          "description": "Final layouts with all dimensions, fixtures, FF&E placement."
+        },
+        {
+          "id": 8,
+          "value": "Comprehensive Material Spec",
+          "linkedActivity": "Material Library",
+          "format": "Document",
+          "clientFacing": "no",
+          "description": "Internal — every finish with code, supplier, application area."
+        },
+        {
+          "id": 9,
+          "value": "Hero Space Renders (5)",
+          "linkedActivity": "Photoreal 3D",
+          "format": "Render",
+          "clientFacing": "yes",
+          "description": "Photoreal renders of the 5 most visible spaces."
+        },
+        {
+          "id": 10,
+          "value": "Joinery Drawings Pack",
+          "linkedActivity": "Joinery & Furniture Design",
+          "format": "Drawing",
+          "clientFacing": "no",
+          "description": "Internal — joinery details for vendor execution."
+        },
+        {
+          "id": 11,
+          "value": "FF&E Schedule",
+          "linkedActivity": "Joinery & Furniture Design",
+          "format": "Document",
+          "clientFacing": "yes",
+          "description": "Furniture, fixtures, equipment list with images and prices."
+        },
+        {
+          "id": 12,
+          "value": "Reflected Ceiling Plan",
+          "linkedActivity": "Lighting Plan",
+          "format": "Drawing",
+          "clientFacing": "no",
+          "description": "Working drawing with fixture positions."
+        },
+        {
+          "id": 13,
+          "value": "Lighting Selection Document",
+          "linkedActivity": "Lighting Plan",
+          "format": "Document",
+          "clientFacing": "yes",
+          "description": "Fixture-by-fixture spec sheet with images."
+        },
+        {
+          "id": 14,
+          "value": "GFC Drawing Set",
+          "linkedActivity": "Architectural Drawings",
+          "format": "Drawing",
+          "clientFacing": "no",
+          "description": "Good-for-construction set — plans, elevations, sections."
+        },
+        {
+          "id": 15,
+          "value": "Joinery Shop Drawings",
+          "linkedActivity": "Joinery Detail Drawings",
+          "format": "Drawing",
+          "clientFacing": "no",
+          "description": "Detailed shop drawings — each piece with hardware, finishes, dimensions."
+        },
+        {
+          "id": 16,
+          "value": "MEP Coordination Drawings",
+          "linkedActivity": "MEP Coordination",
+          "format": "Drawing",
+          "clientFacing": "no",
+          "description": "Coordinated MEP drawings for execution."
+        },
+        {
+          "id": 17,
+          "value": "Initial Quantity Sheet",
+          "linkedActivity": "Quantity Take-off",
+          "format": "Spreadsheet",
+          "clientFacing": "no",
+          "description": "Internal quantity calculations from drawings."
+        },
+        {
+          "id": 18,
+          "value": "Vendor Quote Comparison",
+          "linkedActivity": "Vendor Quotation",
+          "format": "Spreadsheet",
+          "clientFacing": "no",
+          "description": "Side-by-side comparison of vendor quotes per line item."
+        },
+        {
+          "id": 19,
+          "value": "Client BOQ Document",
+          "linkedActivity": "Final Costing",
+          "format": "Document",
+          "clientFacing": "yes",
+          "description": "Final client-facing BOQ with markup, terms, schedule."
+        },
+        {
+          "id": 20,
+          "value": "Snag List Document",
+          "linkedActivity": "Snag Walkthrough",
+          "format": "Document",
+          "clientFacing": "yes",
+          "description": "Photographed list of every defect to be resolved."
+        },
+        {
+          "id": 21,
+          "value": "Maintenance & Warranty Pack",
+          "linkedActivity": "Documentation Handover",
+          "format": "Document",
+          "clientFacing": "yes",
+          "description": "Care instructions, warranty docs, vendor contacts."
+        },
+        {
+          "id": 22,
+          "value": "Portfolio Photos",
+          "linkedActivity": "Final Photoshoot",
+          "format": "Image set",
+          "clientFacing": "yes",
+          "description": "Professional photography — for studio portfolio and client."
+        }
+      ],
+      "MasterLevels": [
+        {
+          "id": 1,
+          "value": "Ground Floor",
+          "propertyType": "Villa",
+          "levelType": "Ground",
+          "levelOrder": 0
+        },
+        {
+          "id": 2,
+          "value": "First Floor",
+          "propertyType": "Villa",
+          "levelType": "Upper",
+          "levelOrder": 1
+        },
+        {
+          "id": 3,
+          "value": "Second Floor",
+          "propertyType": "Villa",
+          "levelType": "Upper",
+          "levelOrder": 2
+        },
+        {
+          "id": 4,
+          "value": "Roof / Terrace",
+          "propertyType": "Villa",
+          "levelType": "Roof",
+          "levelOrder": 3
+        },
+        {
+          "id": 5,
+          "value": "Lower Level",
+          "propertyType": "Penthouse",
+          "levelType": "Ground",
+          "levelOrder": 0
+        },
+        {
+          "id": 6,
+          "value": "Upper Level",
+          "propertyType": "Penthouse",
+          "levelType": "Upper",
+          "levelOrder": 1
+        },
+        {
+          "id": 7,
+          "value": "Terrace",
+          "propertyType": "Penthouse",
+          "levelType": "Roof",
+          "levelOrder": 2
+        },
+        {
+          "id": 8,
+          "value": "Ground Floor",
+          "propertyType": "Café",
+          "levelType": "Ground",
+          "levelOrder": 0
+        },
+        {
+          "id": 9,
+          "value": "Mezzanine",
+          "propertyType": "Café",
+          "levelType": "Mezzanine",
+          "levelOrder": 1
+        },
+        {
+          "id": 10,
+          "value": "Ground Floor",
+          "propertyType": "Corporate HQ/HO",
+          "levelType": "Ground",
+          "levelOrder": 0
+        },
+        {
+          "id": 11,
+          "value": "1st Floor",
+          "propertyType": "Corporate HQ/HO",
+          "levelType": "Upper",
+          "levelOrder": 1
+        },
+        {
+          "id": 12,
+          "value": "2nd Floor",
+          "propertyType": "Corporate HQ/HO",
+          "levelType": "Upper",
+          "levelOrder": 2
+        },
+        {
+          "id": 13,
+          "value": "3rd Floor",
+          "propertyType": "Corporate HQ/HO",
+          "levelType": "Upper",
+          "levelOrder": 3
+        },
+        {
+          "id": 14,
+          "value": "Single Floor",
+          "propertyType": "Flat",
+          "levelType": "Ground",
+          "levelOrder": 0
+        }
+      ],
+      "MasterZones": [
+        {
+          "id": 1,
+          "value": "Public Areas",
+          "propertyType": "Villa",
+          "levelId": 1
+        },
+        {
+          "id": 2,
+          "value": "Wet Areas",
+          "propertyType": "Villa",
+          "levelId": 1
+        },
+        {
+          "id": 3,
+          "value": "Private Areas",
+          "propertyType": "Villa",
+          "levelId": 2
+        },
+        {
+          "id": 4,
+          "value": "Wet Areas",
+          "propertyType": "Villa",
+          "levelId": 2
+        },
+        {
+          "id": 5,
+          "value": "Private Areas",
+          "propertyType": "Villa",
+          "levelId": 3
+        },
+        {
+          "id": 6,
+          "value": "Service Areas",
+          "propertyType": "Villa",
+          "levelId": 3
+        },
+        {
+          "id": 7,
+          "value": "Outdoor Areas",
+          "propertyType": "Villa",
+          "levelId": 4
+        },
+        {
+          "id": 8,
+          "value": "Public Areas",
+          "propertyType": "Penthouse",
+          "levelId": 5
+        },
+        {
+          "id": 9,
+          "value": "Wet Areas",
+          "propertyType": "Penthouse",
+          "levelId": 5
+        },
+        {
+          "id": 10,
+          "value": "Private Areas",
+          "propertyType": "Penthouse",
+          "levelId": 6
+        },
+        {
+          "id": 11,
+          "value": "Wet Areas",
+          "propertyType": "Penthouse",
+          "levelId": 6
+        },
+        {
+          "id": 12,
+          "value": "Outdoor / Terrace",
+          "propertyType": "Penthouse",
+          "levelId": 7
+        },
+        {
+          "id": 13,
+          "value": "Customer Areas",
+          "propertyType": "Café",
+          "levelId": 8
+        },
+        {
+          "id": 14,
+          "value": "Service Areas",
+          "propertyType": "Café",
+          "levelId": 8
+        },
+        {
+          "id": 15,
+          "value": "Back of House",
+          "propertyType": "Café",
+          "levelId": 9
+        },
+        {
+          "id": 16,
+          "value": "Reception & Lobby",
+          "propertyType": "Corporate HQ/HO",
+          "levelId": 10
+        },
+        {
+          "id": 17,
+          "value": "Cafeteria",
+          "propertyType": "Corporate HQ/HO",
+          "levelId": 10
+        },
+        {
+          "id": 18,
+          "value": "Workspace",
+          "propertyType": "Corporate HQ/HO",
+          "levelId": 11
+        },
+        {
+          "id": 19,
+          "value": "Meeting Rooms",
+          "propertyType": "Corporate HQ/HO",
+          "levelId": 12
+        },
+        {
+          "id": 20,
+          "value": "Cabins",
+          "propertyType": "Corporate HQ/HO",
+          "levelId": 13
+        },
+        {
+          "id": 21,
+          "value": "Service Areas",
+          "propertyType": "Corporate HQ/HO",
+          "levelId": 13
+        },
+        {
+          "id": 22,
+          "value": "Public Areas",
+          "propertyType": "Flat",
+          "levelId": 14
+        },
+        {
+          "id": 23,
+          "value": "Private Areas",
+          "propertyType": "Flat",
+          "levelId": 14
+        },
+        {
+          "id": 24,
+          "value": "Wet Areas",
+          "propertyType": "Flat",
+          "levelId": 14
+        }
+      ],
+      "MasterSpaces": [
+        {
+          "id": 1,
+          "value": "Foyer",
+          "zoneId": 1
+        },
+        {
+          "id": 2,
+          "value": "Living Room",
+          "zoneId": 1
+        },
+        {
+          "id": 3,
+          "value": "Dining",
+          "zoneId": 1
+        },
+        {
+          "id": 4,
+          "value": "Powder Room",
+          "zoneId": 2
+        },
+        {
+          "id": 5,
+          "value": "Kitchen",
+          "zoneId": 2
+        },
+        {
+          "id": 6,
+          "value": "Master Bedroom",
+          "zoneId": 3
+        },
+        {
+          "id": 7,
+          "value": "Children's Room",
+          "zoneId": 3
+        },
+        {
+          "id": 8,
+          "value": "Master Bathroom",
+          "zoneId": 4
+        },
+        {
+          "id": 9,
+          "value": "Common Bathroom",
+          "zoneId": 4
+        },
+        {
+          "id": 10,
+          "value": "Guest Bedroom",
+          "zoneId": 5
+        },
+        {
+          "id": 11,
+          "value": "Study",
+          "zoneId": 5
+        },
+        {
+          "id": 12,
+          "value": "Servant Quarter",
+          "zoneId": 6
+        },
+        {
+          "id": 13,
+          "value": "Storage",
+          "zoneId": 6
+        },
+        {
+          "id": 14,
+          "value": "Garden",
+          "zoneId": 7
+        },
+        {
+          "id": 15,
+          "value": "Terrace",
+          "zoneId": 7
+        },
+        {
+          "id": 16,
+          "value": "Seating",
+          "zoneId": 13
+        },
+        {
+          "id": 17,
+          "value": "Counter",
+          "zoneId": 13
+        },
+        {
+          "id": 18,
+          "value": "Order Pickup",
+          "zoneId": 13
+        },
+        {
+          "id": 19,
+          "value": "Kitchen",
+          "zoneId": 14
+        },
+        {
+          "id": 20,
+          "value": "Dishwash",
+          "zoneId": 14
+        },
+        {
+          "id": 21,
+          "value": "Storage",
+          "zoneId": 14
+        },
+        {
+          "id": 22,
+          "value": "Office",
+          "zoneId": 15
+        },
+        {
+          "id": 23,
+          "value": "Staff Toilet",
+          "zoneId": 15
+        },
+        {
+          "id": 24,
+          "value": "Open Workstations",
+          "zoneId": 18
+        },
+        {
+          "id": 25,
+          "value": "Phone Booths",
+          "zoneId": 18
+        },
+        {
+          "id": 26,
+          "value": "Collaboration Zones",
+          "zoneId": 18
+        }
+      ],
+      "MasterFeatures": [
+        {
+          "id": 1,
+          "value": "Wall Treatment",
+          "spaceId": 2
+        },
+        {
+          "id": 2,
+          "value": "Flooring",
+          "spaceId": 2
+        },
+        {
+          "id": 3,
+          "value": "Lighting",
+          "spaceId": 2
+        },
+        {
+          "id": 4,
+          "value": "Furniture",
+          "spaceId": 2
+        },
+        {
+          "id": 5,
+          "value": "False Ceiling",
+          "spaceId": 2
+        },
+        {
+          "id": 6,
+          "value": "Wall Treatment",
+          "spaceId": 6
+        },
+        {
+          "id": 7,
+          "value": "Flooring",
+          "spaceId": 6
+        },
+        {
+          "id": 8,
+          "value": "Wardrobe",
+          "spaceId": 6
+        },
+        {
+          "id": 9,
+          "value": "Bed & Headboard",
+          "spaceId": 6
+        },
+        {
+          "id": 10,
+          "value": "Lighting",
+          "spaceId": 6
+        },
+        {
+          "id": 11,
+          "value": "Wall Tiling",
+          "spaceId": 8
+        },
+        {
+          "id": 12,
+          "value": "Floor Tiling",
+          "spaceId": 8
+        },
+        {
+          "id": 13,
+          "value": "Sanitary Ware",
+          "spaceId": 8
+        },
+        {
+          "id": 14,
+          "value": "Vanity",
+          "spaceId": 8
+        },
+        {
+          "id": 15,
+          "value": "Shower Enclosure",
+          "spaceId": 8
+        },
+        {
+          "id": 16,
+          "value": "Cabinetry",
+          "spaceId": 5
+        },
+        {
+          "id": 17,
+          "value": "Countertop",
+          "spaceId": 5
+        },
+        {
+          "id": 18,
+          "value": "Backsplash",
+          "spaceId": 5
+        },
+        {
+          "id": 19,
+          "value": "Appliances",
+          "spaceId": 5
+        },
+        {
+          "id": 20,
+          "value": "Tables & Chairs",
+          "spaceId": 16
+        },
+        {
+          "id": 21,
+          "value": "Banquette",
+          "spaceId": 16
+        },
+        {
+          "id": 22,
+          "value": "Lighting",
+          "spaceId": 16
+        },
+        {
+          "id": 23,
+          "value": "Wall Treatment",
+          "spaceId": 16
+        }
+      ],
+      "MasterElements": [
+        {
+          "id": 1,
+          "value": "Wall Paint",
+          "featureId": 1
+        },
+        {
+          "id": 2,
+          "value": "Wall Cladding",
+          "featureId": 1
+        },
+        {
+          "id": 3,
+          "value": "Wallpaper",
+          "featureId": 1
+        },
+        {
+          "id": 4,
+          "value": "Marble",
+          "featureId": 2
+        },
+        {
+          "id": 5,
+          "value": "Engineered Wood",
+          "featureId": 2
+        },
+        {
+          "id": 6,
+          "value": "Chandelier",
+          "featureId": 3
+        },
+        {
+          "id": 7,
+          "value": "Cove Lighting",
+          "featureId": 3
+        },
+        {
+          "id": 8,
+          "value": "Spotlights",
+          "featureId": 3
+        },
+        {
+          "id": 9,
+          "value": "Wardrobe Shutter",
+          "featureId": 8
+        },
+        {
+          "id": 10,
+          "value": "Wardrobe Internals",
+          "featureId": 8
+        },
+        {
+          "id": 11,
+          "value": "Wardrobe Handles",
+          "featureId": 8
+        },
+        {
+          "id": 12,
+          "value": "Wall Tile - Field",
+          "featureId": 11
+        },
+        {
+          "id": 13,
+          "value": "Wall Tile - Accent",
+          "featureId": 11
+        },
+        {
+          "id": 14,
+          "value": "WC",
+          "featureId": 13
+        },
+        {
+          "id": 15,
+          "value": "Wash Basin",
+          "featureId": 13
+        },
+        {
+          "id": 16,
+          "value": "Faucets",
+          "featureId": 13
+        },
+        {
+          "id": 17,
+          "value": "Base Cabinets",
+          "featureId": 16
+        },
+        {
+          "id": 18,
+          "value": "Wall Cabinets",
+          "featureId": 16
+        },
+        {
+          "id": 19,
+          "value": "Tall Units",
+          "featureId": 16
+        }
+      ],
+      "MasterSpecifications": [
+        {
+          "id": 1,
+          "value": "Asian Royale Aspira — Matte White",
+          "elementId": 1,
+          "unit": "—",
+          "baseRate": ""
+        },
+        {
+          "id": 2,
+          "value": "Berger Silk Glamor — Off White",
+          "elementId": 1,
+          "unit": "—",
+          "baseRate": ""
+        },
+        {
+          "id": 3,
+          "value": "Texture finish — Lime Wash",
+          "elementId": 1,
+          "unit": "—",
+          "baseRate": ""
+        },
+        {
+          "id": 4,
+          "value": "Italian Marble — Statuario",
+          "elementId": 4,
+          "unit": "sqft",
+          "baseRate": "850"
+        },
+        {
+          "id": 5,
+          "value": "Indian Marble — Makrana",
+          "elementId": 4,
+          "unit": "sqft",
+          "baseRate": "320"
+        },
+        {
+          "id": 6,
+          "value": "Engineered Wood — Pergo Oak",
+          "elementId": 5,
+          "unit": "sqft",
+          "baseRate": "275"
+        },
+        {
+          "id": 7,
+          "value": "PU Lacquer — Matte White",
+          "elementId": 9,
+          "unit": "sqft",
+          "baseRate": "450"
+        },
+        {
+          "id": 8,
+          "value": "Veneer — Walnut Polished",
+          "elementId": 9,
+          "unit": "sqft",
+          "baseRate": "680"
+        },
+        {
+          "id": 9,
+          "value": "Laminate — Greenlam Marine",
+          "elementId": 9,
+          "unit": "sqft",
+          "baseRate": "180"
+        },
+        {
+          "id": 10,
+          "value": "Kohler Veil — Wall Hung WC",
+          "elementId": 14,
+          "unit": "no",
+          "baseRate": "42000"
+        },
+        {
+          "id": 11,
+          "value": "Duravit Starck 3 — WC",
+          "elementId": 14,
+          "unit": "no",
+          "baseRate": "38000"
+        },
+        {
+          "id": 12,
+          "value": "Grohe Eurosmart — Mixer",
+          "elementId": 16,
+          "unit": "no",
+          "baseRate": "8500"
+        },
+        {
+          "id": 13,
+          "value": "Jaquar Continental — Mixer",
+          "elementId": 16,
+          "unit": "no",
+          "baseRate": "4200"
+        }
+      ],
+      "MasterChecklists": [
+        {
+          "id": 1,
+          "value": "QA before delivery — joinery",
+          "elementId": 9,
+          "description": "Inspection points before shutter leaves vendor."
+        },
+        {
+          "id": 2,
+          "value": "Site QC — sanitary fitment",
+          "elementId": 14,
+          "description": "Plumbing alignment, sealant quality, level."
+        },
+        {
+          "id": 3,
+          "value": "Stone quality — Italian marble",
+          "elementId": 4,
+          "description": "Slab inspection, vein matching, polish grade."
+        },
+        {
+          "id": 4,
+          "value": "Lighting circuit verification",
+          "elementId": 6,
+          "description": "Load test, dimmer compatibility, color temp match."
+        }
+      ],
+      "MasterDrawings": [
+        {
+          "id": 1,
+          "value": "Floor Plan",
+          "drawingType": "Plan",
+          "description": "Standard scaled floor plan."
+        },
+        {
+          "id": 2,
+          "value": "RCP",
+          "drawingType": "Plan",
+          "description": "Reflected ceiling plan with lighting layout."
+        },
+        {
+          "id": 3,
+          "value": "Elevation",
+          "drawingType": "Elevation",
+          "description": "Wall elevation with material callouts."
+        },
+        {
+          "id": 4,
+          "value": "Section",
+          "drawingType": "Section",
+          "description": "Cross-section through key areas."
+        },
+        {
+          "id": 5,
+          "value": "Joinery Detail",
+          "drawingType": "Detail",
+          "description": "Construction detail at 1:5 or 1:10."
+        },
+        {
+          "id": 6,
+          "value": "As-Built",
+          "drawingType": "As-Built",
+          "description": "Final as-built drawing post-execution."
+        }
+      ],
+      "MasterReferences": [
+        {
+          "id": 1,
+          "value": "Mood Image",
+          "referenceType": "Inspiration",
+          "description": "Pinterest / Behance / Houzz reference image."
+        },
+        {
+          "id": 2,
+          "value": "Material Sample",
+          "referenceType": "Physical",
+          "description": "Physical sample provided by vendor."
+        },
+        {
+          "id": 3,
+          "value": "Vendor Catalogue",
+          "referenceType": "Catalogue",
+          "description": "Vendor product catalogue or PDF spec sheet."
+        },
+        {
+          "id": 4,
+          "value": "Site Photograph",
+          "referenceType": "Site",
+          "description": "Photo of existing site condition."
+        },
+        {
+          "id": 5,
+          "value": "Similar Project",
+          "referenceType": "Precedent",
+          "description": "Reference to a previous project completion."
+        }
+      ],
+      "MasterBOQItems": [
+        {
+          "id": 1,
+          "value": "Wall Paint — 2 coat application",
+          "unit": "sqft",
+          "baseRate": "18",
+          "category": "Finish"
+        },
+        {
+          "id": 2,
+          "value": "Italian Marble flooring laid",
+          "unit": "sqft",
+          "baseRate": "950",
+          "category": "Stone"
+        },
+        {
+          "id": 3,
+          "value": "Engineered Wood flooring laid",
+          "unit": "sqft",
+          "baseRate": "320",
+          "category": "Wood"
+        },
+        {
+          "id": 4,
+          "value": "PU lacquer joinery — sprayed",
+          "unit": "sqft",
+          "baseRate": "480",
+          "category": "Joinery"
+        },
+        {
+          "id": 5,
+          "value": "Veneer joinery — finished",
+          "unit": "sqft",
+          "baseRate": "720",
+          "category": "Joinery"
+        },
+        {
+          "id": 6,
+          "value": "Wall tiling — installation",
+          "unit": "sqft",
+          "baseRate": "120",
+          "category": "Tile"
+        },
+        {
+          "id": 7,
+          "value": "False ceiling — gypsum",
+          "unit": "sqft",
+          "baseRate": "95",
+          "category": "Ceiling"
+        },
+        {
+          "id": 8,
+          "value": "Cove lighting — installed",
+          "unit": "rft",
+          "baseRate": "450",
+          "category": "Lighting"
+        }
+      ],
+      "MasterProjectTemplates": [
+        {
+          "id": 1,
+          "value": "Mumbai Standard Villa",
+          "linkedCategory": "Home Owner",
+          "linkedPropertyType": "Villa",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "description": "Full turnkey for 4-5 BHK villas. 12-month average build cycle.",
+          "includedScopeDefault": "Full interior design, custom joinery, lighting design, soft furnishings, art curation, end-to-end procurement and execution.",
+          "excludedScopeDefault": "Civil structural changes, exterior landscaping, smart home integration, swimming pool design."
+        },
+        {
+          "id": 2,
+          "value": "Café Quick-Build",
+          "linkedCategory": "F&B",
+          "linkedPropertyType": "Café",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Procurement",
+          "description": "5-month standard café fitout from bare shell. Includes equipment specification.",
+          "includedScopeDefault": "Layout design, joinery, lighting, signage, FF&E procurement, equipment specification, on-site supervision.",
+          "excludedScopeDefault": "Civil works (handled by landlord), brand identity design, menu engineering."
+        },
+        {
+          "id": 3,
+          "value": "Corporate HQ Multi-Phase",
+          "linkedCategory": "Offices",
+          "linkedPropertyType": "Corporate HQ/HO",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Project Management",
+          "description": "For 30,000+ sqft corporate spaces. Multi-floor phased delivery with PMC.",
+          "includedScopeDefault": "Workplace strategy, space planning, design development, working drawings, BoQ, vendor management, project management with weekly reporting.",
+          "excludedScopeDefault": "IT cabling design, AV integration, base-build modifications, security system integration."
+        },
+        {
+          "id": 4,
+          "value": "Penthouse Premium Design-Only",
+          "linkedCategory": "Home Owner",
+          "linkedPropertyType": "Penthouse",
+          "linkedServiceType": "Design + Technical Drawing + Consultation",
+          "description": "High-end penthouses. Design + technical only — client engages separate contractor.",
+          "includedScopeDefault": "Concept design, design development, full working drawings, material specification, vendor recommendations, periodic site reviews (max 6 visits).",
+          "excludedScopeDefault": "Procurement, on-site supervision, contractor coordination, BoQ negotiations."
+        }
+      ],
+      "MasterPropertyTemplates": [
+        {
+          "id": 1,
+          "value": "4BHK Villa Standard",
+          "linkedPropertyType": "Villa",
+          "description": "Standard 5-zone villa: public / private / wet / service / outdoor."
+        },
+        {
+          "id": 2,
+          "value": "Compact Café 1500-2000 sqft",
+          "linkedPropertyType": "Café",
+          "description": "Single-floor café with seating + counter + kitchen + back of house."
+        },
+        {
+          "id": 3,
+          "value": "Corporate HQ Multi-Floor",
+          "linkedPropertyType": "Corporate HQ/HO",
+          "description": "Multi-floor corporate: reception, workspace, meeting rooms, cabins, cafeteria, services."
+        },
+        {
+          "id": 4,
+          "value": "Sea-Facing Duplex Penthouse",
+          "linkedPropertyType": "Penthouse",
+          "description": "Duplex penthouse with terrace deck. Public + private + wet + outdoor."
+        },
+        {
+          "id": 5,
+          "value": "2BHK Urban Flat",
+          "linkedPropertyType": "Flat",
+          "description": "Compact urban flat with public, private, wet zones."
+        }
+      ],
+      "MasterWorkflowTemplates": [
+        {
+          "id": 1,
+          "value": "Standard Residential (Turnkey)",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "description": "Full turnkey residential — 11 stages with detailed activities under each.",
+          "stages": [
+            {
+              "name": "Onboarding",
+              "activities": [
+                "Kickoff & Briefing",
+                "Site Survey",
+                "Design Brief Capture"
+              ]
+            },
+            {
+              "name": "Concept",
+              "activities": [
+                "Mood Boards",
+                "Layout Options",
+                "Material Direction",
+                "Volumetric 3D",
+                "Cost Envelope"
+              ]
+            },
+            {
+              "name": "Design Development",
+              "activities": [
+                "Detailed Layouts",
+                "Material Library",
+                "Photoreal 3D",
+                "Joinery & Furniture Design",
+                "Lighting Plan"
+              ]
+            },
+            {
+              "name": "Client Approval",
+              "activities": []
+            },
+            {
+              "name": "Working Drawings",
+              "activities": [
+                "Architectural Drawings",
+                "Joinery Detail Drawings",
+                "MEP Coordination"
+              ]
+            },
+            {
+              "name": "BOQ",
+              "activities": [
+                "Quantity Take-off",
+                "Vendor Quotation",
+                "Final Costing"
+              ]
+            },
+            {
+              "name": "Procurement",
+              "activities": [
+                "Vendor Selection",
+                "PO Issuance & Tracking",
+                "Sample Approvals"
+              ]
+            },
+            {
+              "name": "Site Execution",
+              "activities": [
+                "Civil Works",
+                "Joinery Installation",
+                "Finishes & Painting",
+                "MEP Installation",
+                "FF&E Install & Styling"
+              ]
+            },
+            {
+              "name": "Snag List",
+              "activities": [
+                "Snag Walkthrough",
+                "Snag Closure"
+              ]
+            },
+            {
+              "name": "Handover",
+              "activities": [
+                "Documentation Handover",
+                "Final Photoshoot"
+              ]
+            },
+            {
+              "name": "Completed",
+              "activities": []
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "value": "Café Fast-Track",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Procurement",
+          "description": "8-stage compressed timeline for café fitouts.",
+          "stages": [
+            {
+              "name": "Onboarding",
+              "activities": [
+                "Kickoff & Briefing",
+                "Site Survey"
+              ]
+            },
+            {
+              "name": "Concept",
+              "activities": [
+                "Mood Boards",
+                "Layout Options",
+                "Cost Envelope"
+              ]
+            },
+            {
+              "name": "Design Development",
+              "activities": [
+                "Detailed Layouts",
+                "Material Library",
+                "Joinery & Furniture Design"
+              ]
+            },
+            {
+              "name": "Working Drawings",
+              "activities": [
+                "Architectural Drawings",
+                "Joinery Detail Drawings"
+              ]
+            },
+            {
+              "name": "BOQ",
+              "activities": [
+                "Quantity Take-off",
+                "Final Costing"
+              ]
+            },
+            {
+              "name": "Procurement",
+              "activities": [
+                "Vendor Selection",
+                "PO Issuance & Tracking"
+              ]
+            },
+            {
+              "name": "Snag List",
+              "activities": [
+                "Snag Walkthrough",
+                "Snag Closure"
+              ]
+            },
+            {
+              "name": "Handover",
+              "activities": [
+                "Documentation Handover"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "value": "Corporate Multi-Phase",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Project Management",
+          "description": "12 stages with phased site delivery for large corporate projects.",
+          "stages": [
+            {
+              "name": "Onboarding",
+              "activities": [
+                "Kickoff & Briefing",
+                "Site Survey",
+                "Design Brief Capture"
+              ]
+            },
+            {
+              "name": "Concept",
+              "activities": [
+                "Mood Boards",
+                "Layout Options",
+                "Volumetric 3D",
+                "Cost Envelope"
+              ]
+            },
+            {
+              "name": "Design Development",
+              "activities": [
+                "Detailed Layouts",
+                "Material Library",
+                "Photoreal 3D",
+                "Lighting Plan"
+              ]
+            },
+            {
+              "name": "Client Approval",
+              "activities": []
+            },
+            {
+              "name": "Working Drawings",
+              "activities": [
+                "Architectural Drawings",
+                "Joinery Detail Drawings",
+                "MEP Coordination"
+              ]
+            },
+            {
+              "name": "BOQ",
+              "activities": [
+                "Quantity Take-off",
+                "Vendor Quotation",
+                "Final Costing"
+              ]
+            },
+            {
+              "name": "Phase 1 Site",
+              "activities": []
+            },
+            {
+              "name": "Phase 2 Site",
+              "activities": []
+            },
+            {
+              "name": "Phase 3 Site",
+              "activities": []
+            },
+            {
+              "name": "Snag List",
+              "activities": []
+            },
+            {
+              "name": "Handover",
+              "activities": [
+                "Documentation Handover",
+                "Final Photoshoot"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "value": "Design-Only Package",
+          "linkedServiceType": "Design + Technical Drawing + Consultation",
+          "description": "6 stages — studio delivers up to working drawings, execution by others.",
+          "stages": [
+            {
+              "name": "Onboarding",
+              "activities": [
+                "Kickoff & Briefing",
+                "Site Survey",
+                "Design Brief Capture"
+              ]
+            },
+            {
+              "name": "Concept",
+              "activities": [
+                "Mood Boards",
+                "Layout Options",
+                "Material Direction",
+                "Cost Envelope"
+              ]
+            },
+            {
+              "name": "Design Development",
+              "activities": [
+                "Detailed Layouts",
+                "Material Library",
+                "Photoreal 3D",
+                "Joinery & Furniture Design",
+                "Lighting Plan"
+              ]
+            },
+            {
+              "name": "Client Approval",
+              "activities": []
+            },
+            {
+              "name": "Working Drawings",
+              "activities": [
+                "Architectural Drawings",
+                "Joinery Detail Drawings",
+                "MEP Coordination"
+              ]
+            },
+            {
+              "name": "Handover",
+              "activities": [
+                "Documentation Handover"
+              ]
+            }
+          ]
+        }
+      ],
+      "MasterTaskChecklists": [
+        {
+          "id": 1,
+          "value": "Onboarding Kickoff",
+          "linkedActivity": "Kickoff & Briefing",
+          "description": "Pre-kickoff prep before first client meeting.",
+          "items": [
+            "Send welcome packet",
+            "Share project portal access",
+            "Schedule kickoff call",
+            "Collect signed contract",
+            "Brief design team internally"
+          ]
+        },
+        {
+          "id": 2,
+          "value": "Site Measurement Protocol",
+          "linkedActivity": "Site Survey",
+          "description": "Standard site measurement and survey checklist.",
+          "items": [
+            "Schedule measurement window with client",
+            "Coordinate with PM and architect",
+            "Record floor-plate dimensions",
+            "Photograph existing condition",
+            "Mark service entries and shafts",
+            "Verify ceiling heights at multiple points",
+            "Note structural columns and beams"
+          ]
+        },
+        {
+          "id": 3,
+          "value": "Mood Board Production",
+          "linkedActivity": "Mood Boards",
+          "description": "Internal review before showing concept to client.",
+          "items": [
+            "Source 30+ reference images per direction",
+            "Compose 3 boards in InDesign",
+            "Print A3 quality",
+            "Material samples physically attached",
+            "Walkthrough rehearsed with PM"
+          ]
+        },
+        {
+          "id": 4,
+          "value": "BOQ Finalization",
+          "linkedActivity": "Final Costing",
+          "description": "Client-ready BOQ before sending.",
+          "items": [
+            "Quantities verified by site team",
+            "Vendor quotes attached and current",
+            "Markup applied per contract",
+            "BOQ peer-reviewed by senior designer",
+            "Client-formatted version prepared",
+            "Variance from concept estimate explained"
+          ]
+        },
+        {
+          "id": 5,
+          "value": "Pre-Handover Walkthrough",
+          "linkedActivity": "Documentation Handover",
+          "description": "Final walkthrough before handing over to client.",
+          "items": [
+            "All snags closed and signed off",
+            "Deep cleaning complete",
+            "Furniture installed and styled",
+            "Final professional photoshoot completed",
+            "Warranty documents prepped",
+            "Client briefed on maintenance protocol",
+            "Keys handover"
+          ]
+        },
+        {
+          "id": 6,
+          "value": "Procurement Tracking",
+          "linkedActivity": "PO Issuance & Tracking",
+          "description": "Weekly procurement coordination.",
+          "items": [
+            "Lead-time tracker updated",
+            "Vendor PO confirmations received",
+            "Site delivery slots booked",
+            "QC inspection scheduled at vendor end",
+            "Damage protocol agreed in writing"
+          ]
+        }
+      ],
+      "MasterPaymentMilestones": [
+        {
+          "id": 1,
+          "value": "Standard 5-stage Residential",
+          "linkedServiceType": "Design + Build (Turnkey)",
+          "description": "15 / 20 / 25 / 30 / 10 across the project lifecycle.",
+          "milestones": [
+            {
+              "name": "Signing advance",
+              "linkedStage": "Onboarding",
+              "percentage": "15",
+              "triggerCondition": "On signed contract",
+              "reminderEnabled": false,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Concept signoff",
+              "linkedStage": "Concept",
+              "percentage": "20",
+              "triggerCondition": "On client approval",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "DD signoff",
+              "linkedStage": "Design Development",
+              "percentage": "25",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Procurement release",
+              "linkedStage": "Procurement",
+              "percentage": "30",
+              "triggerCondition": "On stage start",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Handover",
+              "linkedStage": "Handover",
+              "percentage": "10",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "value": "Café 4-stage Build",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Procurement",
+          "description": "20 / 40 / 30 / 10 — café fast-track.",
+          "milestones": [
+            {
+              "name": "Signing advance",
+              "linkedStage": "Onboarding",
+              "percentage": "20",
+              "triggerCondition": "On signed contract",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Concept + DD",
+              "linkedStage": "Design Development",
+              "percentage": "40",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Working drawings",
+              "linkedStage": "Working Drawings",
+              "percentage": "30",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Handover",
+              "linkedStage": "Handover",
+              "percentage": "10",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "value": "Corporate 6-stage Phased",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Project Management",
+          "description": "10 / 20 / 20 / 30 / 10 / 10 with multi-phase site billing.",
+          "milestones": [
+            {
+              "name": "Signing advance",
+              "linkedStage": "Onboarding",
+              "percentage": "10",
+              "triggerCondition": "On signed contract",
+              "reminderEnabled": false,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Concept signoff",
+              "linkedStage": "Concept",
+              "percentage": "20",
+              "triggerCondition": "On client approval",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "DD complete",
+              "linkedStage": "Design Development",
+              "percentage": "20",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Site mobilization",
+              "linkedStage": "Site Execution",
+              "percentage": "30",
+              "triggerCondition": "On stage start",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Phased site progress",
+              "linkedStage": "Site Execution",
+              "percentage": "10",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Handover",
+              "linkedStage": "Handover",
+              "percentage": "10",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "value": "Design-Only 3-stage",
+          "linkedServiceType": "Design + Technical Drawing + Consultation",
+          "description": "30 / 40 / 30 — design package only.",
+          "milestones": [
+            {
+              "name": "Signing advance",
+              "linkedStage": "Onboarding",
+              "percentage": "30",
+              "triggerCondition": "On signed contract",
+              "reminderEnabled": false,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "DD signoff",
+              "linkedStage": "Design Development",
+              "percentage": "40",
+              "triggerCondition": "On client approval",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            },
+            {
+              "name": "Working drawings handover",
+              "linkedStage": "Handover",
+              "percentage": "30",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "Email"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "value": "Styling Only 50/50",
+          "linkedServiceType": "Design + Technical Drawing + Consultation + Procurement",
+          "description": "50 / 50 — quick styling and procurement.",
+          "milestones": [
+            {
+              "name": "Procurement advance",
+              "linkedStage": "Procurement",
+              "percentage": "50",
+              "triggerCondition": "On stage start",
+              "reminderEnabled": false,
+              "reminderType": "WhatsApp"
+            },
+            {
+              "name": "Final styling",
+              "linkedStage": "Handover",
+              "percentage": "50",
+              "triggerCondition": "On stage completion",
+              "reminderEnabled": true,
+              "reminderType": "WhatsApp"
+            }
+          ]
+        }
+      ],
+      "MasterTeamMembers": [
+        {
+          "id": 1,
+          "value": "Aanya Sharma",
+          "role": "Founder & Principal",
+          "initials": "AS",
+          "accent": "#1A1815",
+          "email": "aanya@studio.in",
+          "tier": "Admin",
+          "dept": "MGT",
+          "status": "Active",
+          "reportsTo": "",
+          "capDay": "8h",
+          "hoursLoad": "Always",
+          "mobile": "+91 98200 11111",
+          "personalEmail": "aanya.sharma@gmail.com",
+          "workPhone": "+91 22 4040 1100",
+          "fathersName": "Mr. Rajesh Sharma",
+          "dob": "1985-04-12",
+          "dateOfJoining": "2017-06-01",
+          "address": "14B Jaybharat Apartments, Bandra West, Mumbai 400050",
+          "emergencyContactName": "Rajesh Sharma (father)",
+          "emergencyContactPhone": "+91 98765 11111",
+          "aadhaar": "6342 8821 4471",
+          "pan": "AKLPS1234N",
+          "accountHolderName": "Aanya Sharma",
+          "bankName": "HDFC Bank",
+          "accountNumber": "50100456789012",
+          "ifsc": "HDFC0001234",
+          "branch": "Bandra West",
+          "responsibilities": [
+            "Studio direction & client relationships",
+            "Final design signoffs",
+            "New business + contract negotiation"
+          ],
+          "otherLinks": [
+            {
+              "label": "LinkedIn",
+              "url": "https://linkedin.com/in/aanya-sharma"
+            },
+            {
+              "label": "Studio website bio",
+              "url": "https://studio.in/team/aanya"
+            }
+          ],
+          "tools": [
+            {
+              "name": "Google Workspace",
+              "username": "aanya@studio.in",
+              "password": "StudioOwner!2024"
+            },
+            {
+              "name": "Figma",
+              "username": "aanya@studio.in",
+              "password": "figma-aanya-2024"
+            },
+            {
+              "name": "1Password",
+              "username": "aanya@studio.in",
+              "password": "••• stored in 1Password itself"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "value": "Riya Sharma",
+          "role": "Senior Project Manager",
+          "initials": "RS",
+          "accent": "#B4593C",
+          "email": "riya@studio.in",
+          "tier": "Manager",
+          "dept": "MGT",
+          "status": "Active",
+          "reportsTo": "AS",
+          "capDay": "8h",
+          "hoursLoad": "Always",
+          "mobile": "+91 98200 22222",
+          "personalEmail": "riya.sharma22@gmail.com",
+          "workPhone": "+91 22 4040 1101",
+          "fathersName": "",
+          "dob": "1990-09-17",
+          "dateOfJoining": "2019-03-15",
+          "address": "A-301 Kalpataru Aura, Ghatkopar West, Mumbai 400084",
+          "emergencyContactName": "Anjali Sharma (sister)",
+          "emergencyContactPhone": "+91 98765 22222",
+          "aadhaar": "7821 9982 0034",
+          "pan": "BNXPS5678M",
+          "accountHolderName": "Riya Sharma",
+          "bankName": "ICICI Bank",
+          "accountNumber": "028801509231",
+          "ifsc": "ICIC0000288",
+          "branch": "Ghatkopar",
+          "responsibilities": [
+            "Day-to-day project execution across portfolio",
+            "Client communication + meeting coordination",
+            "Vendor management for active projects"
+          ],
+          "otherLinks": [
+            {
+              "label": "LinkedIn",
+              "url": "https://linkedin.com/in/riya-sharma"
+            }
+          ],
+          "tools": [
+            {
+              "name": "Asana",
+              "username": "riya@studio.in",
+              "password": "AsanaRiya!Pm"
+            },
+            {
+              "name": "Slack",
+              "username": "riya@studio.in",
+              "password": "shared-via-sso"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "value": "Meher Kapoor",
+          "role": "Senior Designer",
+          "initials": "MK",
+          "accent": "#6B7355",
+          "email": "meher@studio.in",
+          "tier": "Manager",
+          "dept": "DSN",
+          "status": "Active",
+          "reportsTo": "AS",
+          "capDay": "8h",
+          "hoursLoad": "Always",
+          "mobile": "+91 98200 33333",
+          "personalEmail": "meher.kapoor@gmail.com",
+          "workPhone": "+91 22 4040 1102",
+          "fathersName": "",
+          "dob": "1988-11-23",
+          "dateOfJoining": "2018-08-20",
+          "address": "7th Floor Lodha Bellissimo, Mahalaxmi, Mumbai 400011",
+          "emergencyContactName": "Vikram Kapoor (husband)",
+          "emergencyContactPhone": "+91 98765 33333",
+          "aadhaar": "4419 6628 7710",
+          "pan": "CKLPK9101P",
+          "accountHolderName": "Meher Kapoor",
+          "bankName": "HDFC Bank",
+          "accountNumber": "50100789456123",
+          "ifsc": "HDFC0000456",
+          "branch": "Mahalaxmi",
+          "responsibilities": [
+            "Concept + design development for residential portfolio",
+            "Material library + finish selections",
+            "Junior designer mentorship"
+          ],
+          "otherLinks": [
+            {
+              "label": "Behance",
+              "url": "https://behance.net/meher-kapoor"
+            },
+            {
+              "label": "Pinterest",
+              "url": "https://pinterest.com/mkapoor"
+            }
+          ],
+          "tools": [
+            {
+              "name": "Figma",
+              "username": "meher@studio.in",
+              "password": "FigmaSenior2024"
+            },
+            {
+              "name": "AutoCAD",
+              "username": "meher.kapoor",
+              "password": "autodesk-mk-2024"
+            },
+            {
+              "name": "SketchUp Pro",
+              "username": "meher@studio.in",
+              "password": ""
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "value": "Devansh Iyer",
+          "role": "Site Manager",
+          "initials": "DI",
+          "accent": "#A67C5A",
+          "email": "devansh@studio.in",
+          "tier": "Manager",
+          "dept": "SITE",
+          "status": "Active",
+          "reportsTo": "RS",
+          "capDay": "8h",
+          "hoursLoad": "Always",
+          "mobile": "+91 98200 44444",
+          "personalEmail": "d.iyer.site@gmail.com",
+          "workPhone": "",
+          "fathersName": "",
+          "dob": "1987-02-08",
+          "dateOfJoining": "2020-01-10",
+          "address": "B-12 Hiranandani Estate, Thane West, Thane 400607",
+          "emergencyContactName": "Lakshmi Iyer (mother)",
+          "emergencyContactPhone": "+91 98765 44444",
+          "aadhaar": "8829 1144 5567",
+          "pan": "DKMPI2345R",
+          "accountHolderName": "Devansh Iyer",
+          "bankName": "Kotak Mahindra Bank",
+          "accountNumber": "07890011223344",
+          "ifsc": "KKBK0000789",
+          "branch": "Thane",
+          "responsibilities": [
+            "On-site execution coordination + vendor management",
+            "Site progress photos and weekly site updates",
+            "Snag list compilation + tracking"
+          ],
+          "otherLinks": [],
+          "tools": [
+            {
+              "name": "WhatsApp Business",
+              "username": "Devansh - Studio",
+              "password": "OTP via SIM only"
+            },
+            {
+              "name": "CamScanner",
+              "username": "devansh@studio.in",
+              "password": "cam-scan-d-2024"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "value": "Sandeep Mehta",
+          "role": "Studio Accountant",
+          "initials": "SM",
+          "accent": "#D69544",
+          "email": "finance@studio.in",
+          "tier": "Manager",
+          "dept": "ACC",
+          "status": "Active",
+          "reportsTo": "AS",
+          "capDay": "8h",
+          "hoursLoad": "Always",
+          "mobile": "+91 98200 55555",
+          "personalEmail": "sandeep.m.acc@gmail.com",
+          "workPhone": "+91 22 4040 1105",
+          "fathersName": "",
+          "dob": "1982-06-30",
+          "dateOfJoining": "2018-11-05",
+          "address": "C-405 Shree Sai Heights, Andheri East, Mumbai 400069",
+          "emergencyContactName": "Priya Mehta (wife)",
+          "emergencyContactPhone": "+91 98765 55555",
+          "aadhaar": "5511 7733 9921",
+          "pan": "EPLPM6789Q",
+          "accountHolderName": "Sandeep Mehta",
+          "bankName": "SBI",
+          "accountNumber": "20109876543210",
+          "ifsc": "SBIN0000209",
+          "branch": "Andheri East",
+          "responsibilities": [
+            "Project P&L + monthly studio finances",
+            "GST + TDS compliance",
+            "Vendor payment processing + invoice management"
+          ],
+          "otherLinks": [],
+          "tools": [
+            {
+              "name": "Tally Prime",
+              "username": "sandeep@studio.in",
+              "password": "Tally!Acc2024"
+            },
+            {
+              "name": "Zoho Books",
+              "username": "finance@studio.in",
+              "password": "ZohoFinance!24"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "value": "Karan Bhatia",
+          "role": "Junior Designer",
+          "initials": "KB",
+          "accent": "#7A4A4A",
+          "email": "karan@studio.in",
+          "tier": "Doer",
+          "dept": "DSN",
+          "status": "Active",
+          "reportsTo": "MK",
+          "capDay": "8h",
+          "hoursLoad": "—",
+          "mobile": "+91 98200 66666",
+          "personalEmail": "karanbhatia.design@gmail.com",
+          "workPhone": "",
+          "fathersName": "",
+          "dob": "1996-12-04",
+          "dateOfJoining": "2023-04-01",
+          "address": "D-201 Yash Heights, Powai, Mumbai 400076",
+          "emergencyContactName": "Mohan Bhatia (father)",
+          "emergencyContactPhone": "+91 98765 66666",
+          "aadhaar": "",
+          "pan": "",
+          "accountHolderName": "Karan Bhatia",
+          "bankName": "Axis Bank",
+          "accountNumber": "912010012345678",
+          "ifsc": "UTIB0000123",
+          "branch": "Powai",
+          "responsibilities": [
+            "Concept boards + 3D visualisations",
+            "Material samples + supplier coordination",
+            "Drawing redlines for senior review"
+          ],
+          "otherLinks": [
+            {
+              "label": "Behance",
+              "url": "https://behance.net/karan-b"
+            }
+          ],
+          "tools": [
+            {
+              "name": "Figma",
+              "username": "karan@studio.in"
+            },
+            {
+              "name": "SketchUp",
+              "username": "karan.bhatia"
+            },
+            {
+              "name": "Lumion",
+              "username": "karan@studio.in"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "value": "Pooja Desai",
+          "role": "Junior Designer",
+          "initials": "PD",
+          "accent": "#9C5A1F",
+          "email": "pooja@studio.in",
+          "tier": "Doer",
+          "dept": "DSN",
+          "status": "Active",
+          "reportsTo": "MK",
+          "capDay": "8h",
+          "hoursLoad": "—",
+          "mobile": "+91 98200 77777",
+          "personalEmail": "pooja.desai.studio@gmail.com",
+          "workPhone": "",
+          "fathersName": "",
+          "dob": "1997-07-21",
+          "dateOfJoining": "2023-09-18",
+          "address": "12 Sea Bird Co-op, Khar West, Mumbai 400052",
+          "emergencyContactName": "Aarti Desai (mother)",
+          "emergencyContactPhone": "+91 98765 77777",
+          "aadhaar": "",
+          "pan": "",
+          "accountHolderName": "Pooja Desai",
+          "bankName": "HDFC Bank",
+          "accountNumber": "50100234567890",
+          "ifsc": "HDFC0001456",
+          "branch": "Khar",
+          "responsibilities": [
+            "Detailed working drawings + material schedules",
+            "Supplier sample sourcing + cataloguing",
+            "Mood boards + reference compilation"
+          ],
+          "otherLinks": [],
+          "tools": [
+            {
+              "name": "Figma",
+              "username": "pooja@studio.in"
+            },
+            {
+              "name": "AutoCAD",
+              "username": "pooja.desai"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "value": "Anish Rao",
+          "role": "Draftsperson",
+          "initials": "AR",
+          "accent": "#0050E5",
+          "email": "anish@studio.in",
+          "tier": "Doer",
+          "dept": "DSN",
+          "status": "Active",
+          "reportsTo": "MK",
+          "capDay": "8h",
+          "hoursLoad": "—",
+          "mobile": "+91 98200 88888",
+          "personalEmail": "anish.rao.cad@gmail.com",
+          "workPhone": "",
+          "fathersName": "",
+          "dob": "1989-03-14",
+          "dateOfJoining": "2021-07-12",
+          "address": "B-7 Sai Leela Apartments, Vile Parle East, Mumbai 400057",
+          "emergencyContactName": "Sushma Rao (wife)",
+          "emergencyContactPhone": "+91 98765 88888",
+          "aadhaar": "",
+          "pan": "",
+          "accountHolderName": "Anish Rao",
+          "bankName": "Canara Bank",
+          "accountNumber": "0418123456789",
+          "ifsc": "CNRB0000418",
+          "branch": "Vile Parle",
+          "responsibilities": [
+            "Working drawings — plans/elevations/sections/details",
+            "GFC drawing sets + revisions",
+            "CAD library + standards maintenance"
+          ],
+          "otherLinks": [],
+          "tools": [
+            {
+              "name": "AutoCAD LT",
+              "username": "anish.rao"
+            },
+            {
+              "name": "Revit",
+              "username": "anish@studio.in"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "value": "Pratik Joshi",
+          "role": "Site Supervisor",
+          "initials": "PJ",
+          "accent": "#6B7355",
+          "email": "pratik@studio.in",
+          "tier": "Doer",
+          "dept": "SITE",
+          "status": "Active",
+          "reportsTo": "DI",
+          "capDay": "8h",
+          "hoursLoad": "—",
+          "mobile": "+91 98200 99999",
+          "personalEmail": "pratikjoshi.site@gmail.com",
+          "workPhone": "",
+          "fathersName": "",
+          "dob": "1991-08-29",
+          "dateOfJoining": "2022-02-01",
+          "address": "14 Kapadia Chawl, Ghatkopar East, Mumbai 400077",
+          "emergencyContactName": "Ramesh Joshi (father)",
+          "emergencyContactPhone": "+91 98765 99999",
+          "aadhaar": "",
+          "pan": "",
+          "accountHolderName": "Pratik Joshi",
+          "bankName": "Bank of Baroda",
+          "accountNumber": "34560011223344",
+          "ifsc": "BARB0GHATKO",
+          "branch": "Ghatkopar",
+          "responsibilities": [
+            "Daily site supervision — vendor coordination on the ground",
+            "Material receipt + quality check at site",
+            "Site safety + worker management"
+          ],
+          "otherLinks": [],
+          "tools": [
+            {
+              "name": "WhatsApp",
+              "username": "Pratik Joshi"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "value": "Neha Pillai",
+          "role": "Operations Admin",
+          "initials": "NP",
+          "accent": "#A67C5A",
+          "email": "ops@studio.in",
+          "tier": "Doer",
+          "dept": "OPS",
+          "status": "Active",
+          "reportsTo": "AS",
+          "capDay": "8h",
+          "hoursLoad": "—",
+          "mobile": "+91 98201 00000",
+          "personalEmail": "neha.pillai.ops@gmail.com",
+          "workPhone": "+91 22 4040 1110",
+          "fathersName": "",
+          "dob": "1993-05-11",
+          "dateOfJoining": "2022-10-03",
+          "address": "A-1502 Lodha Splendora, Thane West, Thane 400607",
+          "emergencyContactName": "Suresh Pillai (husband)",
+          "emergencyContactPhone": "+91 98766 00000",
+          "aadhaar": "",
+          "pan": "",
+          "accountHolderName": "Neha Pillai",
+          "bankName": "ICICI Bank",
+          "accountNumber": "028901667321",
+          "ifsc": "ICIC0000289",
+          "branch": "Thane",
+          "responsibilities": [
+            "Studio admin — meeting scheduling, courier, supplies",
+            "Vendor PO follow-up + payment tracking handoff",
+            "New project onboarding setup + folder creation"
+          ],
+          "otherLinks": [],
+          "tools": [
+            {
+              "name": "Google Calendar",
+              "username": "ops@studio.in"
+            },
+            {
+              "name": "Slack",
+              "username": "neha@studio.in"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "value": "Aryan Khanna",
+          "role": "Design Intern",
+          "initials": "AK",
+          "accent": "#D69544",
+          "email": "intern@studio.in",
+          "tier": "Intern",
+          "dept": "DSN",
+          "status": "Active",
+          "reportsTo": "MK",
+          "capDay": "6h",
+          "hoursLoad": "—",
+          "mobile": "+91 98201 11111",
+          "personalEmail": "aryankh.designstudent@gmail.com",
+          "workPhone": "",
+          "fathersName": "",
+          "dob": "2002-10-27",
+          "dateOfJoining": "2026-01-15",
+          "address": "BIT Hostel Block C-204, Pune 411037",
+          "emergencyContactName": "Vikas Khanna (father)",
+          "emergencyContactPhone": "+91 98766 11111",
+          "aadhaar": "",
+          "pan": "",
+          "accountHolderName": "",
+          "bankName": "",
+          "accountNumber": "",
+          "ifsc": "",
+          "branch": "",
+          "responsibilities": [
+            "Design assistant — boards, presentations, sample compilation",
+            "6-month internship — graduating SID Bangalore"
+          ],
+          "otherLinks": [
+            {
+              "label": "Portfolio",
+              "url": "https://aryankhanna.studio"
+            }
+          ],
+          "tools": [
+            {
+              "name": "Figma (free)",
+              "username": "aryan@gmail.com"
+            }
+          ]
+        }
+      ],
+      "MasterClients": [
+        {
+          "id": 1,
+          "value": "Aakash Marwah",
+          "initials": "AM",
+          "accent": "#B4593C",
+          "clientType": "individual",
+          "primaryContact": "+91 98201 12345",
+          "primaryEmail": "aakash@marwah.in",
+          "secondaryContactName": "Naina Marwah (wife)",
+          "secondaryContactNumber": "+91 98201 12399",
+          "secondaryEmail": "naina@marwah.in",
+          "address": "Bandra West, Mumbai",
+          "flags": [
+            "VIP"
+          ],
+          "notes": "Original brief was contemporary; family pushed for warmer materials at concept.",
+          "createdOn": "2025-12-01"
+        },
+        {
+          "id": 2,
+          "value": "Karan Vij",
+          "initials": "KV",
+          "accent": "#6B7355",
+          "clientType": "individual",
+          "primaryContact": "+91 98330 44556",
+          "primaryEmail": "karan@kavi.coffee",
+          "secondaryContactName": "",
+          "secondaryContactNumber": "",
+          "secondaryEmail": "",
+          "address": "Linking Road, Mumbai",
+          "flags": [
+            "Repeat client",
+            "Fast decisions"
+          ],
+          "notes": "Owns Kavi Coffee chain — 3 outlets currently, expanding to 6 by 2027. Fast decision-maker.",
+          "createdOn": "2026-01-08"
+        },
+        {
+          "id": 3,
+          "value": "Vikram Saraf",
+          "initials": "VS",
+          "accent": "#7A4A4A",
+          "clientType": "individual",
+          "primaryContact": "+91 98191 33445",
+          "primaryEmail": "vikram@sarafgrp.com",
+          "secondaryContactName": "Priti Saraf (wife)",
+          "secondaryContactNumber": "+91 98191 33455",
+          "secondaryEmail": "",
+          "address": "Lodha Park, Worli, Mumbai",
+          "flags": [
+            "Loves vintage materials"
+          ],
+          "notes": "Family-run jewellery business. Wife is interior taste-maker.",
+          "createdOn": "2025-09-22"
+        },
+        {
+          "id": 4,
+          "value": "Tata Capital Ltd",
+          "initials": "TC",
+          "accent": "#0A2540",
+          "clientType": "organization",
+          "primaryContact": "+91 22 6606 1500",
+          "primaryEmail": "pranav.desai@tatacapital.com",
+          "secondaryContactName": "Pranav Desai (Head, Workplace Strategy)",
+          "secondaryContactNumber": "+91 22 6606 1501",
+          "secondaryEmail": "",
+          "address": "11th Floor, Lodha Excelus, Mumbai",
+          "flags": [
+            "Procurement-driven",
+            "Slow approvals"
+          ],
+          "notes": "Decisions go through Workplace Strategy + Facilities. Single sign-off rare.",
+          "createdOn": "2025-08-15"
+        },
+        {
+          "id": 5,
+          "value": "Hiranandani Communities",
+          "initials": "HC",
+          "accent": "#B4593C",
+          "clientType": "organization",
+          "primaryContact": "+91 22 2576 6464",
+          "primaryEmail": "sanjay@hiranandani.in",
+          "secondaryContactName": "Sanjay Hiranandani (Director)",
+          "secondaryContactNumber": "+91 22 2576 6464",
+          "secondaryEmail": "sanjay@hiranandani.in",
+          "address": "Hiranandani Estate, Thane",
+          "flags": [
+            "Payment person different"
+          ],
+          "notes": "Director signs off on design; finance team handles payments separately.",
+          "createdOn": "2025-11-18"
+        },
+        {
+          "id": 6,
+          "value": "Aditi Singhania",
+          "initials": "AS",
+          "accent": "#7A4A4A",
+          "clientType": "individual",
+          "primaryContact": "+91 98203 77889",
+          "primaryEmail": "aditi@singhaniagrp.com",
+          "secondaryContactName": "",
+          "secondaryContactNumber": "",
+          "secondaryEmail": "",
+          "address": "Singhania Towers, Lower Parel",
+          "flags": [],
+          "notes": "Family business — manages Singhania Group. Tower fitout for new HQ.",
+          "createdOn": "2025-10-30"
+        }
+      ],
+      "MasterVendors": [
+        {
+          "id": 1,
+          "value": "Atlas Build Co.",
+          "initials": "AB",
+          "accent": "#1A1815",
+          "vendorType": "Contractor",
+          "primaryContact": "+91 90040 11122",
+          "primaryEmail": "projects@atlasbuild.in",
+          "gstin": "27AABCA1234L1ZX",
+          "tradesProvided": [
+            "Civil",
+            "Joinery",
+            "Finishing"
+          ],
+          "notes": "Reliable for residential turnkey. Civil + finishing in-house, joinery via subcontract.",
+          "createdOn": "2024-06-10"
+        },
+        {
+          "id": 2,
+          "value": "Lumina Lighting",
+          "initials": "LL",
+          "accent": "#D69544",
+          "vendorType": "Consultant",
+          "primaryContact": "+91 98700 23456",
+          "primaryEmail": "studio@luminalight.in",
+          "gstin": "27AAACL5678M1ZQ",
+          "tradesProvided": [
+            "Lighting Design",
+            "Lighting Spec"
+          ],
+          "notes": "Lighting consultancy — selection + reflected ceiling. Premium work, slow timelines.",
+          "createdOn": "2024-08-12"
+        },
+        {
+          "id": 3,
+          "value": "Espresso Italia",
+          "initials": "EI",
+          "accent": "#A67C5A",
+          "vendorType": "Supplier",
+          "primaryContact": "+91 22 4040 1212",
+          "primaryEmail": "sales@espressoitalia.in",
+          "gstin": "27AABCE9012P1ZK",
+          "tradesProvided": [
+            "Coffee Equipment",
+            "Bar Equipment"
+          ],
+          "notes": "Specialty supplier for cafés — espresso machines, grinders, bar gear.",
+          "createdOn": "2025-01-22"
+        },
+        {
+          "id": 4,
+          "value": "Cushman & Wakefield",
+          "initials": "CW",
+          "accent": "#0A2540",
+          "vendorType": "PMC",
+          "primaryContact": "",
+          "primaryEmail": "india.pmc@cushwake.com",
+          "gstin": "07AABCC3456N1ZM",
+          "tradesProvided": [
+            "Project Management",
+            "Procurement Advisory"
+          ],
+          "notes": "PMC for large corporate fitouts. Manages on behalf of corporate clients.",
+          "createdOn": "2024-03-05"
+        },
+        {
+          "id": 5,
+          "value": "Shapoorji Pallonji",
+          "initials": "SP",
+          "accent": "#6B7355",
+          "vendorType": "Contractor",
+          "primaryContact": "",
+          "primaryEmail": "projects@spcl.com",
+          "gstin": "27AABCS7890Q1ZN",
+          "tradesProvided": [
+            "Civil",
+            "MEP",
+            "Site Execution"
+          ],
+          "notes": "Tier-1 contractor — typically used by developer clients (Hiranandani, Lodha).",
+          "createdOn": "2024-05-18"
+        },
+        {
+          "id": 6,
+          "value": "Studio Acoustics",
+          "initials": "SA",
+          "accent": "#7A4A4A",
+          "vendorType": "Consultant",
+          "primaryContact": "+91 98123 45678",
+          "primaryEmail": "hello@studioacoustics.in",
+          "gstin": "",
+          "tradesProvided": [
+            "Acoustic Design",
+            "Acoustic Spec"
+          ],
+          "notes": "Acoustic consultancy — typically engaged for cafés, offices, music rooms.",
+          "createdOn": "2025-02-14"
+        }
+      ],
+      "MasterStudioSettings": [
+        {
+          "id": 1,
+          "studioName": "Studio/OS Demo",
+          "tagline": "Architecture & Interior Design",
+          "logoUrl": "",
+          "logoInitials": "SO",
+          "logoAccent": "#B4593C",
+          "defaultCity": "Mumbai",
+          "defaultState": "MH",
+          "websiteUrl": "https://studioos.example.in",
+          "foundedYear": "2018",
+          "gstin": "27AAACS1234R1Z1",
+          "pan": "AAACS1234R",
+          "registeredAddress": "301, Heera Panna Mall, Powai, Mumbai 400076, Maharashtra, India",
+          "billingEmail": "billing@studioos.example.in",
+          "cinNumber": "",
+          "defaultServiceType": "Design + Technical Drawing + Consultation",
+          "defaultWorkflowTemplate": "",
+          "defaultPaymentTemplate": "",
+          "defaultProjectIdPrefix": "STD",
+          "defaultReminderChannel": "WhatsApp",
+          "businessHoursStart": "10:00",
+          "businessHoursEnd": "19:00",
+          "workingDays": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+          ],
+          "lastUpdatedOn": "2026-05-05",
+          "lastUpdatedBy": "Aanya Sharma"
+        }
+      ],
+      "MasterApprovalTypes": [
+        {
+          "id": 1,
+          "value": "Concept Sign-off",
+          "linkedStage": "Concept",
+          "clientFacing": "yes",
+          "slaDays": "5",
+          "description": "Major concept direction approval before DD begins."
+        },
+        {
+          "id": 2,
+          "value": "Layout Approval",
+          "linkedStage": "Concept",
+          "clientFacing": "yes",
+          "slaDays": "4",
+          "description": "Floor plan layout sign-off from client."
+        },
+        {
+          "id": 3,
+          "value": "Mood Board / Material",
+          "linkedStage": "Design Development",
+          "clientFacing": "yes",
+          "slaDays": "3",
+          "description": "Material direction, finishes, palette approval."
+        },
+        {
+          "id": 4,
+          "value": "BOQ Approval",
+          "linkedStage": "BOQ",
+          "clientFacing": "yes",
+          "slaDays": "7",
+          "description": "Bill of quantities and pricing sign-off."
+        },
+        {
+          "id": 5,
+          "value": "Drawing Set Release",
+          "linkedStage": "Working Drawings",
+          "clientFacing": "no",
+          "slaDays": "2",
+          "description": "Internal QA before releasing working drawings to site."
+        },
+        {
+          "id": 6,
+          "value": "Vendor PO",
+          "linkedStage": "Procurement",
+          "clientFacing": "no",
+          "slaDays": "2",
+          "description": "Internal approval for purchase orders above threshold."
+        },
+        {
+          "id": 7,
+          "value": "Material Sample",
+          "linkedStage": "Procurement",
+          "clientFacing": "yes",
+          "slaDays": "3",
+          "description": "Physical sample sign-off before bulk order."
+        },
+        {
+          "id": 8,
+          "value": "Variation Order",
+          "linkedStage": "Site Execution",
+          "clientFacing": "yes",
+          "slaDays": "4",
+          "description": "Scope/cost change request during execution."
+        },
+        {
+          "id": 9,
+          "value": "Snag List Closure",
+          "linkedStage": "Snag List",
+          "clientFacing": "yes",
+          "slaDays": "5",
+          "description": "Final defect-list closure before handover."
+        },
+        {
+          "id": 10,
+          "value": "Stage Payment Release",
+          "linkedStage": "Handover",
+          "clientFacing": "yes",
+          "slaDays": "3",
+          "description": "Trigger client payment release per milestone."
+        }
+      ]
+    },
+    "boardColumns": [
+      {
+        "id": "onb",
+        "name": "Onboarding",
+        "color": "#A67C5A"
+      },
+      {
+        "id": "con",
+        "name": "Concept",
+        "color": "#B4593C"
+      },
+      {
+        "id": "dd",
+        "name": "Design Development",
+        "color": "#C4602B"
+      },
+      {
+        "id": "ca",
+        "name": "Client Approval",
+        "color": "#D69544"
+      },
+      {
+        "id": "wd",
+        "name": "Working Drawings",
+        "color": "#8B7355"
+      },
+      {
+        "id": "boq",
+        "name": "BOQ",
+        "color": "#6B7355"
+      },
+      {
+        "id": "proc",
+        "name": "Procurement",
+        "color": "#5A7A4F"
+      },
+      {
+        "id": "site",
+        "name": "Site Execution",
+        "color": "#4A6B5C"
+      },
+      {
+        "id": "snag",
+        "name": "Snag List",
+        "color": "#7A4A4A"
+      },
+      {
+        "id": "hand",
+        "name": "Handover",
+        "color": "#3A4A6B"
+      },
+      {
+        "id": "done",
+        "name": "Completed",
+        "color": "#1A1815"
+      },
+      {
+        "id": "hold",
+        "name": "On Hold",
+        "color": "#9A938A"
+      }
+    ],
+    "theme": {
+      "bone": "#F4F1EA",
+      "paper": "#FCFAF5",
+      "muted-warm": "#EDEAE2",
+      "line": "#E5DFD3",
+      "line-soft": "#EDEAE2",
+      "line-deep": "#D9D2C3",
+      "ink": "#1A1815",
+      "ink-soft": "#6B6660",
+      "ink-faint": "#9A938A",
+      "terra": "#B4593C",
+      "terra-soft": "#F2DDD0",
+      "moss": "#6B7355",
+      "moss-soft": "#DDE2D2",
+      "clay": "#A67C5A"
+    },
+    "themePreset": "warm-studio"
+  }
+}
